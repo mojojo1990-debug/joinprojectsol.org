@@ -1,4 +1,4 @@
-const CACHE_NAME = 'joinprojectsol-community-preview-v5';
+const CACHE_NAME = 'joinprojectsol-community-preview-v6';
 const APP_SHELL = [
   './', './index.html', './offline.html', './404.html',
   './styles.css', './app.js', './manifest.webmanifest',
