@@ -1,21 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-04T14:51:20Z",
+  "verified_at": "2026-12-05T14:38:46Z",
   "events": [
-    {
-      "date": "2026-12-04",
-      "time_local": "11:30 AM–12:30 PM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "Resume writing workshop",
-      "title_es": "Taller de currículum",
-      "address": "The Opportunity Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "For job seekers; register at WorkInTexas.com before attending. Confirm schedule with organizer.",
-      "details_es": "Para quienes buscan empleo; regístrate en WorkInTexas.com antes de asistir. Confirma el horario con el organizador.",
-      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-6/2026-12-04/",
-      "verified": true
-    },
     {
       "date": "2026-12-05",
       "time_local": "9:00 AM–12:00 PM",
@@ -115,6 +101,20 @@
       "verified": true
     },
     {
+      "date": "2026-12-10",
+      "time_local": "2:00 PM–3:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Launch Your Career orientation",
+      "title_es": "Orientación para iniciar tu carrera",
+      "address": "International District Workforce Center, 5757 Alpha Rd., Suite 800, Dallas, TX 75240, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "For job seekers exploring training, career planning and employment support. Register at WorkInTexas.com before attending; schedule may change.",
+      "details_es": "Para quienes buscan empleo, capacitación y orientación profesional. Inscríbete en WorkInTexas.com antes de asistir; el horario puede cambiar.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orientation-information-session-2/2026-12-10/",
+      "verified": true
+    },
+    {
       "date": "2026-12-12",
       "time_local": "10:00 AM–12:00 PM",
       "category": "Education",
@@ -125,7 +125,77 @@
       "organizer": "IntelliChoice / Dallas Public Library",
       "details": "For kindergarten through grade 12; register online at intellichoice.org.",
       "details_es": "Para estudiantes de kínder a 12.º grado; inscríbete en intellichoice.org.",
-      "source_url": "https://dallaslibrary.librarymarket.com/",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-12&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-12",
+      "time_local": "11:00 AM–1:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "SPARK! in the Park",
+      "title_es": "¡SPARK! en el parque",
+      "address": "Klyde Warren Park, 2012 Woodall Rodgers Freeway, Dallas, TX 75201, USA (Reading Room)",
+      "organizer": "SPARK! / Klyde Warren Park",
+      "details": "Free hands-on creative activities for children and families; parking may cost extra.",
+      "details_es": "Actividades creativas gratuitas y prácticas para niños y familias; el estacionamiento puede tener costo.",
+      "source_url": "https://www.klydewarrenpark.org/events-programming/spark-in-the-park-12-12",
+      "verified": true
+    },
+    {
+      "date": "2026-12-12",
+      "time_local": "12:00 PM–2:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Build Your City! architecture activity",
+      "title_es": "¡Construye tu ciudad! Actividad de arquitectura",
+      "address": "Klyde Warren Park, 2012 Woodall Rodgers Freeway, Dallas, TX 75201, USA (Lecture Hall)",
+      "organizer": "AD EX / Klyde Warren Park",
+      "details": "Free drop-in design and construction activity for all ages; craft materials used. Parking may cost extra.",
+      "details_es": "Actividad gratuita de diseño y construcción para todas las edades, sin horario fijo de llegada. Se usan materiales de manualidades; el estacionamiento puede tener costo.",
+      "source_url": "https://www.klydewarrenpark.org/events-programming/build-your-city-12-12",
+      "verified": true
+    },
+    {
+      "date": "2026-12-12",
+      "time_local": "8:30 AM (start)",
+      "category": "Community",
+      "category_es": "Comunidad",
+      "title": "S.M. Wright Christmas in the Park",
+      "title_es": "Navidad en el parque de S.M. Wright",
+      "address": "Automobile Building, Fair Park, 3809 Grand Ave., Dallas, TX 75210, USA",
+      "organizer": "S.M. Wright Foundation",
+      "details": "Free holiday assistance for eligible low-income families. In-person registration required at People's Missionary Baptist Church, 3119 Pine St., Dallas, Dec 5 or Dec 8–10, 9:30 AM–2 PM. Bring ID, proof of residence, one month of pay stubs if applicable, and children's birth certificates. See official requirements before traveling; enter Fair Park Gate 6.",
+      "details_es": "Ayuda navideña gratuita para familias de bajos ingresos que cumplan los requisitos. Inscripción presencial en People's Missionary Baptist Church, 3119 Pine St., Dallas, el 5 o del 8 al 10 de diciembre, de 9:30 a. m. a 2 p. m. Lleva identificación, comprobante de domicilio, talones de pago de un mes si corresponde y actas de nacimiento de los niños. Consulta los requisitos oficiales antes de salir; entra por la puerta 6 de Fair Park.",
+      "source_url": "https://www.fairparkdallas.com/events/detail/sm-wright-christmas-in-the-park",
+      "verified": true
+    },
+    {
+      "date": "2026-12-12",
+      "time_local": "8:30 AM (doors; about 2 hours)",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Feed The City meal packing",
+      "title_es": "Empaque de comidas de Feed The City",
+      "address": "Bowl & Barrel, 8084 Park Ln., Suite 145, Dallas, TX 75231, USA",
+      "organizer": "Tango Charities",
+      "details": "All ages; one adult per five youth. Free registration for every participant, but each must bring supplies for 25–30 meals. Announcements at 9 AM; see supply list and waiver.",
+      "details_es": "Todas las edades; un adulto por cada cinco menores. Inscripción gratuita para cada participante, pero cada persona debe llevar suministros para 25–30 comidas. Avisos a las 9 a. m.; consulta la lista y el acuerdo de participación.",
+      "source_url": "https://www.tangocharities.org/events/dallas",
+      "verified": true
+    },
+    {
+      "date": "2026-12-13",
+      "time_local": "12:00 PM–4:00 PM",
+      "category": "Community",
+      "category_es": "Comunidad",
+      "title": "Viola's House Christmas at Fair Park",
+      "title_es": "Navidad en Fair Park con Viola's House",
+      "address": "Tower Building / Centennial Hall, Fair Park (Gate 5), 3809 Grand Ave., Dallas, TX 75210, USA",
+      "organizer": "Viola's House",
+      "details": "For families with at least one child aged 0–36 months; older siblings welcome. Onsite registration opens 11 AM; preregistration link on organizer page. First come, first served. No prerequisite class.",
+      "details_es": "Para familias con al menos un niño de 0 a 36 meses; hermanos mayores bienvenidos. Inscripción presencial desde las 11 a. m.; enlace de preinscripción en la página del organizador. Por orden de llegada. No se exige clase previa.",
+      "source_url": "https://www.violashouse.org/christmasatfairpark",
       "verified": true
     },
     {
@@ -153,7 +223,7 @@
       "organizer": "Dallas Public Library / Wilkinson Center",
       "details": "Adults 18+; learn reading and speaking in English, classroom A. Confirm enrollment with library.",
       "details_es": "Para mayores de 18 años; aprende a leer y hablar inglés, aula A. Confirma la inscripción con la biblioteca.",
-      "source_url": "https://dallaslibrary.librarymarket.com/",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-17&ongoing_events=hide",
       "verified": true
     },
     {
@@ -167,7 +237,35 @@
       "organizer": "Dallas Public Library / Wilkinson Center",
       "details": "Adults 18+; high school equivalency and career preparation, classroom B. Confirm enrollment with library.",
       "details_es": "Para mayores de 18 años; preparación para equivalencia de secundaria y empleo, aula B. Confirma la inscripción con la biblioteca.",
-      "source_url": "https://dallaslibrary.librarymarket.com/",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-17&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-17",
+      "time_local": "10:30 AM–1:30 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Social media basics",
+      "title_es": "Conceptos básicos de redes sociales",
+      "address": "Hampton-Illinois Branch Library, 2951 S. Hampton Rd., Dallas, TX 75224, USA (Classrooms A & B)",
+      "organizer": "Dallas Public Library",
+      "details": "Beginner digital skills class for adults 18+. Registration required through library calendar.",
+      "details_es": "Clase de habilidades digitales para principiantes de 18 años o más. Inscripción obligatoria mediante el calendario de la biblioteca.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-17&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-17",
+      "time_local": "3:15 PM–3:45 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Free after-school snack for children",
+      "title_es": "Merienda gratuita para niños",
+      "address": "Hampton-Illinois Branch Library, 2951 S. Hampton Rd., Dallas, TX 75224, USA",
+      "organizer": "Dallas Public Library / Education PV",
+      "details": "Free snack for children ages 0–18 in the library lobby.",
+      "details_es": "Merienda gratuita para niños de 0 a 18 años en el vestíbulo de la biblioteca.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-17&ongoing_events=hide",
       "verified": true
     }
   ]
