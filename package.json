@@ -1,12 +1,12 @@
 {
   "name": "joinprojectsol-community-website",
-  "version": "0.3.0-preview.1",
+  "version": "0.3.0-preview.2",
   "private": true,
   "type": "module",
   "description": "Bilingual Dallas-first community concept website, served statically with GitHub Pages.",
   "scripts": {
-    "check": "python3 check_site.py && node --check app.js && node --check service-worker.js",
-    "test": "npm run check && node --test homepage.test.mjs retired-chat.test.mjs"
+    "check": "python3 check_site.py && node --check app.js && node --check service-worker.js && node --check today-in-dallas.js",
+    "test": "npm run check && node --test homepage.test.mjs retired-chat.test.mjs bulletin.test.cjs"
   },
   "engines": {
     "node": ">=20"

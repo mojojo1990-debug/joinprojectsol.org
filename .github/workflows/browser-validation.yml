@@ -1,0 +1,26 @@
+name: Bulletin browser validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned Playwright (test-only)
+        run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.65.2
+      - name: Install browser engines
+        run: npx playwright install --with-deps chromium webkit
+      - name: Validate real browser migration and offline recovery
+        run: node bulletin.browser.mjs
