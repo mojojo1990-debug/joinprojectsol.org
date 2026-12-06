@@ -73,7 +73,16 @@
   $('#event-category').addEventListener('change',event=>{category=event.target.value;render();});
   $('#clear-filters').addEventListener('click',()=>{query='';category='';$('#event-search').value='';$('#event-category').value='';render();});
   render({refreshCategories:true});
-  fetch('community-events.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('feed');return r.json();}).then(x=>{
+  // Direct bulletin visitors must update the worker even without opening Home.
+  if (typeof navigator !== 'undefined' && navigator.serviceWorker) {
+    navigator.serviceWorker.register('./service-worker.js', {updateViaCache:'none'})
+      .then(registration => registration.update()).catch(() => {});
+  }
+  // v6 intercepts requests before cache:no-store reaches the network. Give the
+  // first request on each page a new cache key while the newer worker activates.
+  const feedNonce=typeof crypto!=='undefined' && typeof crypto.randomUUID==='function'
+    ? crypto.randomUUID() : Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+  fetch('community-events.json?bulletin='+encodeURIComponent(feedNonce),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('feed');return r.json();}).then(x=>{
     if(!x||!Array.isArray(x.events)||typeof x.verified_at!=='string'||!Number.isFinite(Date.parse(x.verified_at)))throw Error('invalid feed');
     feed=x;state='ready';render({refreshCategories:true});
   }).catch(()=>{feed={events:[],verified_at:null};state='error';render({refreshCategories:true});});
