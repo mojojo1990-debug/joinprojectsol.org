@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0-preview.2 — AX-WEB-002 Dallas bulletin
+
+- Add bilingual text and category filters, result counts, and saved bulletin language preference.
+- Fetch daily bulletin data directly rather than serve stale service-worker cache; provide explicit failure and freshness warnings.
+- Add 17 bulletin regression tests to the existing website check command; retain the daily feed, its schema, and the existing homepage.
+- Browser and production verification remain required before release.
+
 ## 0.3.0-preview.1 — Retire AI chat and focus on the community
 
 - Removed the live AI chat backend and its mocked API tests.
