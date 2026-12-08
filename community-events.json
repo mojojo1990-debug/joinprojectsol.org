@@ -1,33 +1,19 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-07T14:09:10Z",
+  "verified_at": "2026-12-08T14:20:03Z",
   "events": [
     {
-      "date": "2026-12-07",
-      "time_local": "11:30 AM–3:00 PM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "Tech Mondays: individual computer help",
-      "title_es": "Lunes de tecnología: ayuda informática individual",
-      "address": "Martin Luther King Jr. Branch Library, 2922 Martin Luther King Jr. Blvd., Dallas, TX 75215, USA (Classrooms 1 & 2)",
-      "organizer": "Dallas Public Library / Dallas Innovation Alliance",
-      "details": "Adults 18+; individual digital skills and computer assistance, with or without your own device. Registration required via the library event page.",
-      "details_es": "Para mayores de 18 años; ayuda individual con computadoras y habilidades digitales, con o sin dispositivo propio. Inscripción obligatoria en la página del evento.",
-      "source_url": "https://dallaslibrary.librarymarket.com/event/tech-mondays-dallas-innovation-alliance-531380",
-      "verified": true
-    },
-    {
-      "date": "2026-12-07",
-      "time_local": "2:00 PM–3:00 PM",
+      "date": "2026-12-08",
+      "time_local": "10:00 AM–2:00 PM",
       "category": "Employment",
       "category_es": "Empleo",
-      "title": "WorkInTexas virtual workshop",
-      "title_es": "Taller virtual de WorkInTexas",
-      "address": "Online (Microsoft Teams; organizer page), Dallas, TX, USA",
+      "title": "Harbor Freight job fair",
+      "title_es": "Feria de empleo de Harbor Freight",
+      "address": "Redbird Workforce Center, 3560 W. Camp Wisdom Rd., Suite 110, Dallas, TX 75237, USA",
       "organizer": "Workforce Solutions Greater Dallas",
-      "details": "For job seekers and employers; learn the state job-matching platform. Register at WorkInTexas.com first. Schedule may change.",
-      "details_es": "Para quienes buscan empleo y empleadores; aprende a usar la plataforma estatal de empleo. Inscríbete primero en WorkInTexas.com. Horario sujeto a cambios.",
-      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-work-in-texas-workshop-virtual/2026-12-07/",
+      "details": "Recruiting event for job seekers. The organizer does not specify positions, eligibility or registration; confirm before traveling.",
+      "details_es": "Evento de contratación para personas que buscan empleo. El organizador no indica puestos, requisitos ni inscripción; confirma antes de salir.",
+      "source_url": "https://www.wfsdallas.com/event/harbor-freight-job-fair/",
       "verified": true
     },
     {
@@ -39,8 +25,8 @@
       "title_es": "Inicia tu carrera – Redbird",
       "address": "Redbird Workforce Center, 3560 W. Camp Wisdom Rd., Suite 110, Dallas, TX 75237, USA",
       "organizer": "Workforce Solutions Greater Dallas",
-      "details": "In-person career information session. Event page does not state eligibility or registration; confirm with organizer.",
-      "details_es": "Sesión informativa presencial sobre empleo. La página no indica requisitos ni inscripción; confirma con el organizador.",
+      "details": "In-person career information session. Event page does not state eligibility or registration; confirm with organizer. Organizer page displays a past-event notice despite today's listed time; confirm session before traveling.",
+      "details_es": "Sesión informativa presencial sobre empleo. La página no indica requisitos ni inscripción; confirma con el organizador. La página muestra un aviso de evento pasado pese al horario indicado para hoy; confirma la sesión antes de salir.",
       "source_url": "https://www.wfsdallas.com/event/launch-your-career-information-session-in-person/",
       "verified": true
     },
@@ -255,6 +241,48 @@
       "verified": true
     },
     {
+      "date": "2026-12-14",
+      "time_local": "11:30 AM–3:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Tech Mondays: individual computer help",
+      "title_es": "Lunes de tecnología: ayuda informática individual",
+      "address": "Martin Luther King Jr. Branch Library, 2922 Martin Luther King Jr. Blvd., Dallas, TX 75215, USA (Classrooms 1 & 2)",
+      "organizer": "Dallas Public Library / Dallas Innovation Alliance",
+      "details": "Adults 18+; computer assistance, digital literacy and help accessing benefits, with or without a device. Combined registration covers all listed sessions; registration closes Dec 28 at 9:30 AM.",
+      "details_es": "Para mayores de 18 años; ayuda informática, alfabetización digital y ayuda para acceder a beneficios, con o sin dispositivo. La inscripción conjunta cubre todas las sesiones; cierra el 28 de diciembre a las 9:30 a. m.",
+      "source_url": "https://dallaslibrary.librarymarket.com/event/tech-mondays-dallas-innovation-alliance-531380",
+      "verified": true
+    },
+    {
+      "date": "2026-12-15",
+      "time_local": "10:00 AM–11:00 AM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Job seeker peer support club",
+      "title_es": "Club de apoyo mutuo para la búsqueda de empleo",
+      "address": "J. Erik Jonsson Central Library, 1515 Young St., Dallas, TX 75201, USA (Classroom TaiPei D, 6th floor)",
+      "organizer": "Dallas Public Library",
+      "details": "Adults 18+; connect with other job seekers and receive guidance from library staff. Registration not stated on the daily calendar.",
+      "details_es": "Para mayores de 18 años; conecta con otras personas que buscan empleo y recibe orientación del personal de la biblioteca. El calendario diario no indica inscripción.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-15&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-16",
+      "time_local": "10:00 AM–1:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Aramark hiring event",
+      "title_es": "Evento de contratación de Aramark",
+      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Hospital food service, cleaning and utility roles, including floater positions. Reliable transportation and schedule flexibility required; cooks need culinary experience. Bring résumés and an active, updated WorkInTexas account. Registration not specified.",
+      "details_es": "Puestos de alimentación hospitalaria, limpieza y servicios generales, incluidos puestos rotativos. Se requiere transporte confiable y flexibilidad de horarios; los cocineros necesitan experiencia culinaria. Lleva currículums y una cuenta activa y actualizada de WorkInTexas. No se indica inscripción.",
+      "source_url": "https://www.wfsdallas.com/event/aramark-hiring-event-2/",
+      "verified": true
+    },
+    {
       "date": "2026-12-16",
       "time_local": "1:00 PM–3:00 PM",
       "category": "Food assistance",
@@ -280,6 +308,20 @@
       "details": "Adults 18+; no singing experience needed. Library programs are free.",
       "details_es": "Para mayores de 18 años; no se necesita experiencia. Los programas de la biblioteca son gratuitos.",
       "source_url": "https://dallaslibrary.librarymarket.com/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-17",
+      "time_local": "10:00 AM–1:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Pleasant Grove job fair",
+      "title_es": "Feria de empleo de Pleasant Grove",
+      "address": "Pleasant Grove Workforce Center, 1125 S. Buckner Blvd., Dallas, TX 75217, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Meet recruiters from FedEx, Parkland Hospital, Allied Universal Services and Atlantis Employment. Bring résumés and an active, updated WorkInTexas account. Employer-specific qualifications and registration not stated.",
+      "details_es": "Conoce reclutadores de FedEx, Parkland Hospital, Allied Universal Services y Atlantis Employment. Lleva currículums y una cuenta activa y actualizada de WorkInTexas. No se indican requisitos específicos ni inscripción.",
+      "source_url": "https://www.wfsdallas.com/event/pleasant-grove-job-fair-7/",
       "verified": true
     },
     {
@@ -367,6 +409,48 @@
       "verified": true
     },
     {
+      "date": "2026-12-19",
+      "time_local": "1:00 PM–3:00 PM (confirm end time)",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Souper Saturday pantry volunteer session",
+      "title_es": "Voluntariado de Souper Saturday en la despensa",
+      "address": "6919 Lindsley Ave., Dallas, TX 75223, USA",
+      "organizer": "Soup Angels",
+      "details": "Help prepare soup and organize pantry supplies. RSVP on event page; age requirements not stated. Weekly description says 1–3 PM, but recurring event metadata is inconsistent; confirm end time and availability.",
+      "details_es": "Ayuda a preparar sopa y organizar suministros de la despensa. Confirma asistencia en la página del evento; no se indican requisitos de edad. La descripción semanal indica de 1 a 3 p. m., pero los datos del evento recurrente no coinciden; confirma horario de cierre y disponibilidad.",
+      "source_url": "https://www.soupangels.org/event-details/souper-saturday-a-gathering-of-soup-angels-2026-12-19-13-00",
+      "verified": true
+    },
+    {
+      "date": "2026-12-21",
+      "time_local": "11:30 AM–3:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Tech Mondays: individual computer help",
+      "title_es": "Lunes de tecnología: ayuda informática individual",
+      "address": "Martin Luther King Jr. Branch Library, 2922 Martin Luther King Jr. Blvd., Dallas, TX 75215, USA (Classrooms 1 & 2)",
+      "organizer": "Dallas Public Library / Dallas Innovation Alliance",
+      "details": "Adults 18+; computer assistance, digital literacy and help accessing benefits, with or without a device. Combined registration covers all listed sessions; registration closes Dec 28 at 9:30 AM.",
+      "details_es": "Para mayores de 18 años; ayuda informática, alfabetización digital y ayuda para acceder a beneficios, con o sin dispositivo. La inscripción conjunta cubre todas las sesiones; cierra el 28 de diciembre a las 9:30 a. m.",
+      "source_url": "https://dallaslibrary.librarymarket.com/event/tech-mondays-dallas-innovation-alliance-531380",
+      "verified": true
+    },
+    {
+      "date": "2026-12-28",
+      "time_local": "11:30 AM–3:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Tech Mondays: individual computer help",
+      "title_es": "Lunes de tecnología: ayuda informática individual",
+      "address": "Martin Luther King Jr. Branch Library, 2922 Martin Luther King Jr. Blvd., Dallas, TX 75215, USA (Classrooms 1 & 2)",
+      "organizer": "Dallas Public Library / Dallas Innovation Alliance",
+      "details": "Adults 18+; computer assistance, digital literacy and help accessing benefits, with or without a device. Combined registration covers all listed sessions; registration closes Dec 28 at 9:30 AM.",
+      "details_es": "Para mayores de 18 años; ayuda informática, alfabetización digital y ayuda para acceder a beneficios, con o sin dispositivo. La inscripción conjunta cubre todas las sesiones; cierra el 28 de diciembre a las 9:30 a. m.",
+      "source_url": "https://dallaslibrary.librarymarket.com/event/tech-mondays-dallas-innovation-alliance-531380",
+      "verified": true
+    },
+    {
       "date": "2027-01-13",
       "time_local": "12:00 PM–2:00 PM",
       "category": "Food assistance",
@@ -392,6 +476,20 @@
       "details": "Free groceries for community households; no registration.",
       "details_es": "Alimentos gratuitos para hogares de la comunidad; sin inscripción.",
       "source_url": "https://www.ftsoutreach.org/events/2026/10/14/blessings-on-the-go-roosevelt-highschool-gsnfd-fcgkt",
+      "verified": true
+    },
+    {
+      "date": "2027-01-27",
+      "time_local": "9:00 AM–1:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Free groceries at Son of Man Worship Center",
+      "title_es": "Alimentos gratuitos en Son of Man Worship Center",
+      "address": "4409 Pioneer Rd., Balch Springs, TX 75180, USA",
+      "organizer": "Feed The Streetz / Son of Man Worship Center",
+      "details": "Free groceries for anyone in need; no sign-up required. Volunteer registration link also available on organizer page.",
+      "details_es": "Alimentos gratuitos para cualquier persona que los necesite; no se requiere inscripción. La página del organizador también ofrece un enlace para voluntariado.",
+      "source_url": "https://www.ftsoutreach.org/events/2026/11/7/mobile-pantry-nnnp3-tbfxd",
       "verified": true
     },
     {
