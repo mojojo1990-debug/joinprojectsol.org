@@ -1,47 +1,19 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-08T14:20:03Z",
+  "verified_at": "2026-12-09T14:14:43Z",
   "events": [
     {
-      "date": "2026-12-08",
-      "time_local": "10:00 AM–2:00 PM",
+      "date": "2026-12-09",
+      "time_local": "11:00 AM–12:30 PM",
       "category": "Employment",
       "category_es": "Empleo",
-      "title": "Harbor Freight job fair",
-      "title_es": "Feria de empleo de Harbor Freight",
-      "address": "Redbird Workforce Center, 3560 W. Camp Wisdom Rd., Suite 110, Dallas, TX 75237, USA",
+      "title": "Launch Your Career orientation – Opportunity Center",
+      "title_es": "Orientación para iniciar tu carrera – Opportunity Center",
+      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
       "organizer": "Workforce Solutions Greater Dallas",
-      "details": "Recruiting event for job seekers. The organizer does not specify positions, eligibility or registration; confirm before traveling.",
-      "details_es": "Evento de contratación para personas que buscan empleo. El organizador no indica puestos, requisitos ni inscripción; confirma antes de salir.",
-      "source_url": "https://www.wfsdallas.com/event/harbor-freight-job-fair/",
-      "verified": true
-    },
-    {
-      "date": "2026-12-08",
-      "time_local": "10:00 AM–11:30 AM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "Launch Your Career – Redbird",
-      "title_es": "Inicia tu carrera – Redbird",
-      "address": "Redbird Workforce Center, 3560 W. Camp Wisdom Rd., Suite 110, Dallas, TX 75237, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "In-person career information session. Event page does not state eligibility or registration; confirm with organizer. Organizer page displays a past-event notice despite today's listed time; confirm session before traveling.",
-      "details_es": "Sesión informativa presencial sobre empleo. La página no indica requisitos ni inscripción; confirma con el organizador. La página muestra un aviso de evento pasado pese al horario indicado para hoy; confirma la sesión antes de salir.",
-      "source_url": "https://www.wfsdallas.com/event/launch-your-career-information-session-in-person/",
-      "verified": true
-    },
-    {
-      "date": "2026-12-08",
-      "time_local": "2:00 PM–3:30 PM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "R.I.S.E. résumé workshop",
-      "title_es": "Taller R.I.S.E. de currículum",
-      "address": "International District Workforce Center, 5757 Alpha Rd., Suite 800, Dallas, TX 75240, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "For job seekers; tailor résumés to vacancies. Register at WorkInTexas.com beforehand; schedule may change.",
-      "details_es": "Para quienes buscan empleo; adapta tu currículum a las vacantes. Inscríbete antes en WorkInTexas.com; horario sujeto a cambios.",
-      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-41/2026-12-08/",
+      "details": "No-cost orientation for job seekers about training, career planning and employment services. Register at WorkInTexas.com beforehand; schedule subject to change.",
+      "details_es": "Orientación gratuita para quienes buscan empleo sobre capacitación, planificación profesional y servicios de empleo. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orientation-information-session-4/",
       "verified": true
     },
     {
@@ -88,6 +60,20 @@
     },
     {
       "date": "2026-12-10",
+      "time_local": "10:00 AM–12:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Garland Workforce Center job fair",
+      "title_es": "Feria de empleo del centro laboral de Garland",
+      "address": "Garland Workforce Center, 530 Clara Barton Blvd., Suite 270, Garland, TX 75042, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Hiring event for job seekers in the Dallas area. Employers, individual eligibility and registration are not specified in the event listing; confirm before traveling.",
+      "details_es": "Feria de contratación para quienes buscan empleo en el área de Dallas. La ficha no indica empresas, requisitos individuales ni inscripción; confirma antes de salir.",
+      "source_url": "https://www.wfsdallas.com/event/garland-workforce-center-job-fair-5/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-10",
       "time_local": "2:00 PM–3:30 PM",
       "category": "Employment",
       "category_es": "Empleo",
@@ -112,6 +98,34 @@
       "details": "For ages 0–18; free nutritious snack in the lobby.",
       "details_es": "Para edades de 0 a 18 años; merienda nutritiva gratuita en el vestíbulo.",
       "source_url": "https://dallaslibrary.librarymarket.com/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-11",
+      "time_local": "11:30 AM–12:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de currículum – Opportunity Center",
+      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Job seekers learn to tailor résumés and highlight relevant skills. Register at WorkInTexas.com before attending.",
+      "details_es": "Las personas que buscan empleo aprenden a adaptar su currículum y destacar habilidades pertinentes. Inscríbete en WorkInTexas.com antes de asistir.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-6/2026-12-11/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-11",
+      "time_local": "3:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. interview workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de entrevistas – Opportunity Center",
+      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Job seekers practice interview preparation, responses and follow-up. Register at WorkInTexas.com before attending; schedule subject to change.",
+      "details_es": "Las personas que buscan empleo practican la preparación, respuestas y seguimiento de entrevistas. Inscríbete en WorkInTexas.com antes de asistir; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-55/2026-12-11/",
       "verified": true
     },
     {
@@ -224,6 +238,20 @@
       "details": "Reserve a free ticket for each soup; maximum five soups. No other eligibility requirements stated. Pickup 1–3 PM; donations optional.",
       "details_es": "Reserva un boleto gratuito por cada sopa; máximo cinco sopas. No se indican otros requisitos de elegibilidad. Recogida de 1 a 3 p. m.; donaciones opcionales.",
       "source_url": "https://www.soupangels.org/event-details/brownies-meals-free-soup-pantry-17",
+      "verified": true
+    },
+    {
+      "date": "2026-12-12",
+      "time_local": "1:00 PM–9:00 PM",
+      "category": "Community",
+      "category_es": "Comunidad",
+      "title": "Fiestas Navideñas at the Latino Cultural Center",
+      "title_es": "Fiestas Navideñas en el Centro Cultural Latino",
+      "address": "Latino Cultural Center, 2600 Live Oak St., Dallas, TX 75204, USA",
+      "organizer": "Latino Cultural Center / Representa Foundation",
+      "details": "Free all-ages celebration with Latin American music, dance and family crafts. Vendor purchases may cost money. Organizer offers event information and tickets; advance registration requirement not stated.",
+      "details_es": "Celebración gratuita para todas las edades con música, baile y manualidades familiares de América Latina. Las compras a vendedores pueden tener costo. El organizador ofrece información y boletos; no indica inscripción previa obligatoria.",
+      "source_url": "https://www.eventbrite.com/e/fiestas-navidenas-at-the-lcc-tickets-2005150389793",
       "verified": true
     },
     {
@@ -406,6 +434,34 @@
       "details": "Easy one-mile guided hike; program targets ages 5–10. Preserve admission free with optional $5 donation. Confirm event registration, age rules, any fees and weather.",
       "details_es": "Caminata guiada fácil de una milla; programa dirigido a edades de 5 a 10 años. Entrada a la reserva gratuita con donación opcional de $5. Confirma inscripción, edades, posibles cuotas y clima.",
       "source_url": "https://audubondallas.org/events/junior-ranger-hike-2/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-19",
+      "time_local": "10:00 AM–12:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Cultivate the Community: free produce and garden volunteering",
+      "title_es": "Cultiva la comunidad: verduras gratuitas y voluntariado en el huerto",
+      "address": "10th St. Community Garden, 1300 E. Clarendon Dr., Dallas, TX 75203, USA",
+      "organizer": "Oak Cliff Veggie Project",
+      "details": "Free fresh produce via drive-through; distribution begins at 10 AM. No recipient eligibility or registration rules stated. Volunteer sign-up is linked; event page says volunteers start 8:30 AM, calendar says 9 AM; confirm shift before travel.",
+      "details_es": "Verduras frescas gratuitas desde el automóvil; distribución desde las 10 a. m. No se indican requisitos de elegibilidad ni inscripción para recibir alimentos. Hay enlace para voluntarios; la ficha indica inicio a las 8:30 a. m. y el calendario a las 9 a. m.; confirma el turno antes de salir.",
+      "source_url": "https://www.oakcliffveggieproject.org/events/cultivate-the-community-december",
+      "verified": true
+    },
+    {
+      "date": "2026-12-19",
+      "time_local": "12:00 PM–2:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Young Creators Collective: Holiday Gift Lab",
+      "title_es": "Colectivo de Jóvenes Creadores: taller de regalos navideños",
+      "address": "Halperin Park, 626 S. R. L. Thornton Fwy., Dallas, TX 75203, USA",
+      "organizer": "Halperin Park / Workshop DTX",
+      "details": "Free hands-on creative workshop for ages 8–19; make gifts and explore design. See organizer ticket page to reserve and confirm availability.",
+      "details_es": "Taller creativo práctico gratuito para edades de 8 a 19 años; crea regalos y explora el diseño. Consulta la página de boletos del organizador para reservar y confirmar disponibilidad.",
+      "source_url": "https://www.eventbrite.com/e/young-creators-collectivewith-workshop-dtx-tickets-2004618193981",
       "verified": true
     },
     {
