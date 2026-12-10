@@ -1,63 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-09T14:14:43Z",
+  "verified_at": "2026-12-10T14:40:14Z",
   "events": [
-    {
-      "date": "2026-12-09",
-      "time_local": "11:00 AM–12:30 PM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "Launch Your Career orientation – Opportunity Center",
-      "title_es": "Orientación para iniciar tu carrera – Opportunity Center",
-      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "No-cost orientation for job seekers about training, career planning and employment services. Register at WorkInTexas.com beforehand; schedule subject to change.",
-      "details_es": "Orientación gratuita para quienes buscan empleo sobre capacitación, planificación profesional y servicios de empleo. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
-      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orientation-information-session-4/",
-      "verified": true
-    },
-    {
-      "date": "2026-12-09",
-      "time_local": "12:00 PM–2:00 PM",
-      "category": "Food assistance",
-      "category_es": "Ayuda alimentaria",
-      "title": "Free groceries at Royce West Leadership Academy",
-      "title_es": "Alimentos gratuitos en Royce West Leadership Academy",
-      "address": "6605 Sebring Dr., Dallas, TX 75241, USA",
-      "organizer": "Feed The Streetz / Royce West Leadership Academy",
-      "details": "Community grocery distribution; organizer calendar says no registration needed.",
-      "details_es": "Distribución de alimentos para la comunidad; el calendario del organizador indica que no hace falta inscribirse.",
-      "source_url": "https://www.ftsoutreach.org/events/2026/9/24/blessing-on-the-go-at-royce-west-leadership-acadamey-7hpsw-9gt8n-me7ek",
-      "verified": true
-    },
-    {
-      "date": "2026-12-09",
-      "time_local": "12:30 PM–2:00 PM",
-      "category": "Food assistance",
-      "category_es": "Ayuda alimentaria",
-      "title": "Free groceries at Roosevelt High School",
-      "title_es": "Alimentos gratuitos en Roosevelt High School",
-      "address": "525 Bonnie View Rd., parking lot off Morrell, Dallas, TX 75203, USA",
-      "organizer": "Feed The Streetz / H.O.P.E.",
-      "details": "Free groceries for households; no registration required.",
-      "details_es": "Alimentos gratuitos para hogares; no se requiere inscripción.",
-      "source_url": "https://www.ftsoutreach.org/events/2026/10/14/blessings-on-the-go-roosevelt-highschool-gsnfd",
-      "verified": true
-    },
-    {
-      "date": "2026-12-09",
-      "time_local": "2:00 PM–3:30 PM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "R.I.S.E. interview preparation workshop",
-      "title_es": "Taller R.I.S.E. de preparación para entrevistas",
-      "address": "International District Workforce Center, 5757 Alpha Rd., Suite 800, Dallas, TX 75240, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "Job seekers practice interview preparation and follow-up. Register at WorkInTexas.com before attending; schedule subject to change.",
-      "details_es": "Las personas que buscan empleo practican la preparación y el seguimiento de entrevistas. Inscríbete en WorkInTexas.com antes de asistir; horario sujeto a cambios.",
-      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-59/2026-12-09/",
-      "verified": true
-    },
     {
       "date": "2026-12-10",
       "time_local": "10:00 AM–12:00 PM",
@@ -101,6 +45,20 @@
       "verified": true
     },
     {
+      "date": "2026-12-10",
+      "time_local": "4:00 PM–5:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Washi tape airplane art",
+      "title_es": "Aviones de papel con cinta decorativa",
+      "address": "Hampton-Illinois Branch Library, Classroom A & B, 2951 S. Hampton Rd., Dallas, TX 75224, USA",
+      "organizer": "Dallas Public Library",
+      "details": "Free activity for ages 6–12: build a paper airplane using decorative tape and explore flight through creative play. Registration not listed; confirm on the official calendar.",
+      "details_es": "Actividad gratuita para edades de 6 a 12 años: construye un avión de papel con cinta decorativa y explora el vuelo mediante el juego creativo. No se indica inscripción; confirma en el calendario oficial.",
+      "source_url": "https://dallaslibrary.librarymarket.com/",
+      "verified": true
+    },
+    {
       "date": "2026-12-11",
       "time_local": "11:30 AM–12:30 PM",
       "category": "Employment",
@@ -112,6 +70,20 @@
       "details": "Job seekers learn to tailor résumés and highlight relevant skills. Register at WorkInTexas.com before attending.",
       "details_es": "Las personas que buscan empleo aprenden a adaptar su currículum y destacar habilidades pertinentes. Inscríbete en WorkInTexas.com antes de asistir.",
       "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-6/2026-12-11/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-11",
+      "time_local": "1:00 PM–2:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Technology for Life (Spanish)",
+      "title_es": "Tecnología para la vida (español)",
+      "address": "Prairie Creek Branch Library, Classroom 1, 9609 Lake June Rd., Dallas, TX 75217, USA",
+      "organizer": "Dallas Public Library",
+      "details": "Free Spanish-language technology session for adults 18+. Specific topic and registration requirements are not stated on the calendar; confirm with the library.",
+      "details_es": "Sesión gratuita de tecnología en español para mayores de 18 años. El calendario no indica el tema específico ni requisitos de inscripción; confirma con la biblioteca.",
+      "source_url": "https://dallaslibrary.librarymarket.com/",
       "verified": true
     },
     {
@@ -297,6 +269,20 @@
       "verified": true
     },
     {
+      "date": "2026-12-15",
+      "time_local": "10:00 AM–11:30 AM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Launch Your Career orientation – Redbird",
+      "title_es": "Orientación para iniciar tu carrera – Redbird",
+      "address": "Redbird Workforce Center, 3560 W. Camp Wisdom Rd., Suite 110, Dallas, TX 75237, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Career orientation for job seekers covering training, career planning and employment resources. Register at WorkInTexas.com before attending; schedule subject to change.",
+      "details_es": "Orientación para quienes buscan empleo sobre capacitación, planificación profesional y recursos laborales. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orienteation-information-session-5/2026-12-15/",
+      "verified": true
+    },
+    {
       "date": "2026-12-16",
       "time_local": "10:00 AM–1:00 PM",
       "category": "Employment",
@@ -409,6 +395,34 @@
       "verified": true
     },
     {
+      "date": "2026-12-18",
+      "time_local": "11:30 AM–12:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de currículum – Opportunity Center",
+      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "For job seekers: develop targeted résumés that highlight skills and achievements. Register beforehand at WorkInTexas.com; dates and times may change.",
+      "details_es": "Para quienes buscan empleo: prepara currículums adaptados que destaquen habilidades y logros. Inscríbete previamente en WorkInTexas.com; fechas y horarios sujetos a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-6/2026-12-18/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-18",
+      "time_local": "3:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. interview workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de entrevistas – Opportunity Center",
+      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "For job seekers: practice interview preparation, answering questions and follow-up. Register beforehand at WorkInTexas.com; dates and times may change.",
+      "details_es": "Para quienes buscan empleo: practica la preparación para entrevistas, respuestas y seguimiento. Inscríbete previamente en WorkInTexas.com; fechas y horarios sujetos a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-55/2026-12-18/",
+      "verified": true
+    },
+    {
       "date": "2026-12-19",
       "time_local": "9:00 AM–12:00 PM (confirm end time)",
       "category": "Volunteering",
@@ -448,6 +462,20 @@
       "details": "Free fresh produce via drive-through; distribution begins at 10 AM. No recipient eligibility or registration rules stated. Volunteer sign-up is linked; event page says volunteers start 8:30 AM, calendar says 9 AM; confirm shift before travel.",
       "details_es": "Verduras frescas gratuitas desde el automóvil; distribución desde las 10 a. m. No se indican requisitos de elegibilidad ni inscripción para recibir alimentos. Hay enlace para voluntarios; la ficha indica inicio a las 8:30 a. m. y el calendario a las 9 a. m.; confirma el turno antes de salir.",
       "source_url": "https://www.oakcliffveggieproject.org/events/cultivate-the-community-december",
+      "verified": true
+    },
+    {
+      "date": "2026-12-19",
+      "time_local": "10:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Frank Wise Park community cleanup",
+      "title_es": "Limpieza comunitaria del parque Frank Wise",
+      "address": "Frank Wise Park, 6600 Pastor Bailey Dr., Dallas, TX 75237, USA",
+      "organizer": "Make The Healthy Choice Foundation",
+      "details": "Help clean and protect local trails. Register via the organizer; its event listing does not state age restrictions or a fee. Confirm any requirements before attending.",
+      "details_es": "Ayuda a limpiar y proteger los senderos locales. Inscríbete mediante el organizador; la ficha no indica restricciones de edad ni costo. Confirma los requisitos antes de asistir.",
+      "source_url": "https://www.makethc.org/events/park-clean-up-frank-wise-park",
       "verified": true
     },
     {
@@ -560,6 +588,48 @@
       "details": "Free groceries for community households. No registration required; note this occurrence ends at 1 PM.",
       "details_es": "Alimentos gratuitos para hogares de la comunidad. No se requiere inscripción; esta jornada termina a la 1 p. m.",
       "source_url": "https://www.ftsoutreach.org/events/2026/9/24/blessing-on-the-go-at-royce-west-leadership-acadamey-7hpsw-9gt8n-me7ek-f4fxb-pylm2",
+      "verified": true
+    },
+    {
+      "date": "2027-02-10",
+      "time_local": "12:00 PM–2:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Free groceries at Royce West Leadership Academy",
+      "title_es": "Alimentos gratuitos en Royce West Leadership Academy",
+      "address": "Royce West Leadership Academy, 6605 Sebring Dr., Dallas, TX 75241, USA",
+      "organizer": "Feed The Streetz / Royce West Leadership Academy",
+      "details": "Free groceries for community households; no registration required.",
+      "details_es": "Alimentos gratuitos para hogares de la comunidad; no se requiere inscripción.",
+      "source_url": "https://www.ftsoutreach.org/events/2026/9/24/blessing-on-the-go-at-royce-west-leadership-acadamey-7hpsw-9gt8n-me7ek-f4fxb-nyagl",
+      "verified": true
+    },
+    {
+      "date": "2027-02-10",
+      "time_local": "12:30 PM–2:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Free groceries at Roosevelt High School",
+      "title_es": "Alimentos gratuitos en Roosevelt High School",
+      "address": "525 Bonnie View Rd., parking lot off Morrell, Dallas, TX 75203, USA",
+      "organizer": "Feed The Streetz / H.O.P.E.",
+      "details": "Free groceries for community households; no registration required.",
+      "details_es": "Alimentos gratuitos para hogares de la comunidad; no se requiere inscripción.",
+      "source_url": "https://www.ftsoutreach.org/events/2026/10/14/blessings-on-the-go-roosevelt-highschool-gsnfd-fcgkt-y9sh9",
+      "verified": true
+    },
+    {
+      "date": "2027-02-25",
+      "time_local": "12:00 PM–1:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Free groceries at Royce West Leadership Academy",
+      "title_es": "Alimentos gratuitos en Royce West Leadership Academy",
+      "address": "Royce West Leadership Academy, 6605 Sebring Dr., Dallas, TX 75241, USA",
+      "organizer": "Feed The Streetz / Royce West Leadership Academy",
+      "details": "Free groceries for community households; no registration required.",
+      "details_es": "Alimentos gratuitos para hogares de la comunidad; no se requiere inscripción.",
+      "source_url": "https://www.ftsoutreach.org/events/2026/9/24/blessing-on-the-go-at-royce-west-leadership-acadamey-7hpsw-9gt8n-me7ek-f4fxb-nyagl-kzn94",
       "verified": true
     }
   ]
