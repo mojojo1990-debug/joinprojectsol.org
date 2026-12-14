@@ -1,21 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-13T14:53:19Z",
+  "verified_at": "2026-12-14T14:26:44Z",
   "events": [
-    {
-      "date": "2026-12-13",
-      "time_local": "12:00 PM–4:00 PM",
-      "category": "Community",
-      "category_es": "Comunidad",
-      "title": "Viola's House Christmas at Fair Park",
-      "title_es": "Navidad en Fair Park con Viola's House",
-      "address": "Tower Building / Centennial Hall, Fair Park (Gate 5), 3809 Grand Ave., Dallas, TX 75210, USA",
-      "organizer": "Viola's House",
-      "details": "For families with at least one child aged 0–36 months; older siblings welcome. Onsite registration opens 11 AM; preregistration link on organizer page. First come, first served. No prerequisite class.",
-      "details_es": "Para familias con al menos un niño de 0 a 36 meses; hermanos mayores bienvenidos. Inscripción presencial desde las 11 a. m.; enlace de preinscripción en la página del organizador. Por orden de llegada. No se exige clase previa.",
-      "source_url": "https://www.violashouse.org/christmasatfairpark",
-      "verified": true
-    },
     {
       "date": "2026-12-14",
       "time_local": "11:30 AM–3:00 PM",
@@ -522,6 +508,20 @@
     },
     {
       "date": "2026-12-21",
+      "time_local": "11:00 AM–12:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – Irving",
+      "title_es": "Taller de currículum R.I.S.E. – Irving",
+      "address": "Irving Workforce Center, 2110 W. Walnut Hill Ln., Suite 100, Irving, TX 75038, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Job seekers can learn to tailor résumés to vacancies and highlight their experience. Register at WorkInTexas.com before attending; schedule subject to change.",
+      "details_es": "Las personas que buscan empleo pueden aprender a adaptar su currículum a las vacantes y destacar su experiencia. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-44/2026-12-21/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-21",
       "time_local": "11:30 AM–3:00 PM",
       "category": "Education",
       "category_es": "Educación",
@@ -532,6 +532,48 @@
       "details": "Adults 18+; computer assistance, digital literacy and help accessing benefits, with or without a device. Combined registration covers all listed sessions; registration closes Dec 28 at 9:30 AM.",
       "details_es": "Para mayores de 18 años; ayuda informática, alfabetización digital y ayuda para acceder a beneficios, con o sin dispositivo. La inscripción conjunta cubre todas las sesiones; cierra el 28 de diciembre a las 9:30 a. m.",
       "source_url": "https://dallaslibrary.librarymarket.com/event/tech-mondays-dallas-innovation-alliance-531380",
+      "verified": true
+    },
+    {
+      "date": "2026-12-21",
+      "time_local": "1:00 PM–2:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – Pleasant Grove",
+      "title_es": "Taller de currículum R.I.S.E. – Pleasant Grove",
+      "address": "Pleasant Grove Workforce Center, 1125 S. Buckner Blvd., Dallas, TX 75217, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Job seekers can learn to tailor résumés to vacancies and highlight their experience. Register at WorkInTexas.com before attending; schedule subject to change.",
+      "details_es": "Las personas que buscan empleo pueden aprender a adaptar su currículum a las vacantes y destacar su experiencia. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-46/2026-12-21/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-22",
+      "time_local": "10:00 AM–11:30 AM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Launch Your Career orientation – Redbird",
+      "title_es": "Orientación para iniciar tu carrera – Redbird",
+      "address": "Redbird Workforce Center, 3560 W. Camp Wisdom Rd., Suite 110, Dallas, TX 75237, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Career orientation for job seekers covering job search, skills and WIOA training resources. Register beforehand at WorkInTexas.com; schedule subject to change.",
+      "details_es": "Orientación sobre búsqueda de empleo, desarrollo de habilidades y recursos de capacitación WIOA. Inscríbete antes en WorkInTexas.com; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orienteation-information-session-5/2026-12-22/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-22",
+      "time_local": "11:00 AM–12:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Computer Help – Career Launch Pad, Highland Hills",
+      "title_es": "Ayuda informática y laboral – Highland Hills",
+      "address": "Highland Hills Branch Library, 6200 Bonnie View Rd., Dallas, TX 75241, USA (Computer Area)",
+      "organizer": "Dallas Public Library",
+      "details": "Free individual library staff assistance with job searching for adults 18+. Book a session with the branch; check availability before visiting.",
+      "details_es": "Ayuda individual gratuita del personal de la biblioteca para buscar empleo, para mayores de 18 años. Reserva una sesión con la sucursal y confirma disponibilidad antes de acudir.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-22&ongoing_events=hide",
       "verified": true
     },
     {
@@ -546,6 +588,34 @@
       "details": "Adults 18+; computer assistance, digital literacy and help accessing benefits, with or without a device. Combined registration covers all listed sessions; registration closes Dec 28 at 9:30 AM.",
       "details_es": "Para mayores de 18 años; ayuda informática, alfabetización digital y ayuda para acceder a beneficios, con o sin dispositivo. La inscripción conjunta cubre todas las sesiones; cierra el 28 de diciembre a las 9:30 a. m.",
       "source_url": "https://dallaslibrary.librarymarket.com/event/tech-mondays-dallas-innovation-alliance-531380",
+      "verified": true
+    },
+    {
+      "date": "2027-01-05",
+      "time_local": "6:00 PM–7:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "VITA tax assistance volunteer information session",
+      "title_es": "Sesión informativa para voluntarios de asistencia tributaria VITA",
+      "address": "Online (virtual Dallas College event)",
+      "organizer": "Dallas College",
+      "details": "Students, employees, retirees and community members can explore training and IRS certification to help households access free tax preparation. Register through event page; virtual invitation arrives in one to two business days.",
+      "details_es": "Estudiantes, empleados, jubilados y miembros de la comunidad pueden conocer la capacitación y certificación del IRS para ayudar a familias con la preparación gratuita de impuestos. Inscríbete en la ficha; la invitación virtual llega en uno o dos días hábiles.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/vita-volunteer-information-sessions-jan-2027/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-08",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/",
       "verified": true
     },
     {
@@ -577,6 +647,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-15",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_1",
+      "verified": true
+    },
+    {
       "date": "2027-01-16",
       "time_local": "9:00 AM–12:00 PM",
       "category": "Volunteering",
@@ -588,6 +672,34 @@
       "details": "Help restore the preserve. RSVP; arrive by 8:45 AM to register. Children over 12 welcome with an adult. Bring water and closed-toe shoes; tools provided. If canceled, rescheduled to the following Saturday. The current event page says Jan 16; an older filtered calendar shows Jan 9, so reconfirm before travel.",
       "details_es": "Ayuda a restaurar la reserva. Confirma asistencia y llega a las 8:45 a. m. para registrarte. Menores mayores de 12 años con un adulto. Lleva agua y calzado cerrado; se proporcionan herramientas. Si se cancela, se reprograma para el sábado siguiente. La ficha actual indica el 16 de enero; un calendario filtrado anterior muestra el 9, así que confirma antes de salir.",
       "source_url": "https://www.texaslandconservancy.org/events/oak-cliff-nature-preserve-workday-january-2027",
+      "verified": true
+    },
+    {
+      "date": "2027-01-22",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – RedBird",
+      "title_es": "Día de despensa comunitaria – RedBird",
+      "address": "Dallas College Workforce Center at RedBird, 3662 W. Camp Wisdom Rd., Suite 2065, Dallas, TX 75237, USA (second floor, RB251)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries open to the public; no enrollment or registration required. Free clothing may be available depending on inventory.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. Puede haber ropa gratuita según las existencias.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-22",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_2",
       "verified": true
     },
     {
@@ -616,6 +728,20 @@
       "details": "Free groceries for community households. No registration required; note this occurrence ends at 1 PM.",
       "details_es": "Alimentos gratuitos para hogares de la comunidad. No se requiere inscripción; esta jornada termina a la 1 p. m.",
       "source_url": "https://www.ftsoutreach.org/events/2026/9/24/blessing-on-the-go-at-royce-west-leadership-acadamey-7hpsw-9gt8n-me7ek-f4fxb-pylm2",
+      "verified": true
+    },
+    {
+      "date": "2027-01-29",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_3",
       "verified": true
     },
     {
