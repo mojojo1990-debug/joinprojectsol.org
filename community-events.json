@@ -1,91 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-15T14:08:43Z",
+  "verified_at": "2026-12-16T14:27:44.313Z",
   "events": [
-    {
-      "date": "2026-12-15",
-      "time_local": "9:00 AM–12:00 PM",
-      "category": "Volunteering",
-      "category_es": "Voluntariado",
-      "title": "Jubilee Park food pantry stocking",
-      "title_es": "Voluntariado para abastecer la despensa de Jubilee Park",
-      "address": "Jubilee Park & Community Center, 917 Bank St., Dallas, TX 75223, USA",
-      "organizer": "Jubilee Park & Community Center",
-      "details": "Stock pantry shelves with food from North Texas Food Bank. New volunteers complete an application and waiver; returning volunteers reserve a shift. Age restrictions and remaining capacity not stated.",
-      "details_es": "Abastece los estantes de la despensa con alimentos de North Texas Food Bank. Los nuevos voluntarios completan una solicitud y una exención de responsabilidad; quienes regresan reservan un turno. No se indican restricciones de edad ni cupos restantes.",
-      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-stocking-volunteer-opportunity/2026-12-15/",
-      "verified": true
-    },
-    {
-      "date": "2026-12-15",
-      "time_local": "10:00 AM–11:00 AM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "Job seeker peer support club",
-      "title_es": "Club de apoyo mutuo para la búsqueda de empleo",
-      "address": "J. Erik Jonsson Central Library, 1515 Young St., Dallas, TX 75201, USA (Classroom TaiPei D, 6th floor)",
-      "organizer": "Dallas Public Library",
-      "details": "Adults 18+; connect with other job seekers and receive guidance from library staff. Registration not stated on the daily calendar.",
-      "details_es": "Para mayores de 18 años; conecta con otras personas que buscan empleo y recibe orientación del personal de la biblioteca. El calendario diario no indica inscripción.",
-      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-15&ongoing_events=hide",
-      "verified": true
-    },
-    {
-      "date": "2026-12-15",
-      "time_local": "10:00 AM–11:30 AM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "Launch Your Career orientation – Redbird",
-      "title_es": "Orientación para iniciar tu carrera – Redbird",
-      "address": "Redbird Workforce Center, 3560 W. Camp Wisdom Rd., Suite 110, Dallas, TX 75237, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "Career orientation for job seekers covering training, career planning and employment resources. Register at WorkInTexas.com before attending; schedule subject to change.",
-      "details_es": "Orientación para quienes buscan empleo sobre capacitación, planificación profesional y recursos laborales. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
-      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orienteation-information-session-5/2026-12-15/",
-      "verified": true
-    },
-    {
-      "date": "2026-12-15",
-      "time_local": "10:30 AM–11:30 AM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "Toddler storytime – North Oak Cliff",
-      "title_es": "Hora de cuentos para niños pequeños – North Oak Cliff",
-      "address": "North Oak Cliff Branch Library, 302 W. Tenth St., Dallas, TX 75208, USA (Auditorium)",
-      "organizer": "Dallas Public Library",
-      "details": "Free early literacy activities with stories, songs and movement; suggested ages 18 months–3 years. No advance registration listed.",
-      "details_es": "Actividades gratuitas de lectura temprana con cuentos, canciones y movimiento; edades sugeridas de 18 meses a 3 años. No se indica inscripción previa.",
-      "source_url": "https://dallaslibrary.librarymarket.com/index.php/event/bilingual-storytime-hora-de-cuentos-bilingue-528308",
-      "verified": true
-    },
-    {
-      "date": "2026-12-15",
-      "time_local": "11:00 AM–12:00 PM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "Computer Help – Career Launch Pad, Highland Hills",
-      "title_es": "Ayuda informática – Career Launch Pad, Highland Hills",
-      "address": "Highland Hills Branch Library, 6200 Bonnie View Rd., Dallas, TX 75241, USA (Computer Area)",
-      "organizer": "Dallas Public Library",
-      "details": "Free individual help for adults 18+ with job applications, résumés, computers and community resources. Appointments preferred; walk-ins subject to availability.",
-      "details_es": "Ayuda individual gratuita para mayores de 18 años con solicitudes de empleo, currículums, computadoras y recursos comunitarios. Se prefieren citas; atención sin cita según disponibilidad.",
-      "source_url": "https://dallaslibrary.librarymarket.com/index.php/event/computer-help-clp-526456",
-      "verified": true
-    },
-    {
-      "date": "2026-12-15",
-      "time_local": "2:00 PM–3:00 PM",
-      "category": "Volunteering",
-      "category_es": "Voluntariado",
-      "title": "VITA tax assistance volunteer information session",
-      "title_es": "Sesión informativa para voluntarios de asistencia tributaria VITA",
-      "address": "Online (virtual Dallas College event)",
-      "organizer": "Dallas College",
-      "details": "Students, employees, retirees and community members can learn about volunteer roles, training and IRS certification for free tax preparation services. Register through the event page; meeting link is sent within one to two business days.",
-      "details_es": "Estudiantes, empleados, jubilados y miembros de la comunidad pueden conocer las funciones de voluntariado, capacitación y certificación del IRS para ayudar con la preparación gratuita de impuestos. Inscríbete en la ficha del evento; el enlace de la reunión se envía en uno o dos días hábiles.",
-      "source_url": "https://www.dallascollege.edu/events/basic-needs/2026/vita-volunteer-information-sessions-dec-2026/?event_type=recurs_1",
-      "verified": true
-    },
     {
       "date": "2026-12-16",
       "time_local": "10:00 AM–1:00 PM",
@@ -130,6 +46,20 @@
     },
     {
       "date": "2026-12-16",
+      "time_local": "10:00 AM–11:00 AM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. career reinvention – Pleasant Grove",
+      "title_es": "R.I.S.E. renovación profesional – Pleasant Grove",
+      "address": "Pleasant Grove Workforce Center, 1125 S. Buckner Blvd., Dallas, TX 75217, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Career transition workshop for job seekers to identify strengths, set goals and plan next steps. Registration requirements not stated; confirm with organizer.",
+      "details_es": "Taller de transición profesional para identificar fortalezas, definir metas y planificar los próximos pasos. No se indican requisitos de inscripción; confirma con el organizador.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-time-to-reinvent-yourself-workshop-27/2026-12-16/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-16",
       "time_local": "10:30 AM–11:30 AM",
       "category": "Education",
       "category_es": "Educación",
@@ -151,8 +81,8 @@
       "title_es": "Feria de empleo del centro laboral de Irving",
       "address": "Irving Workforce Center, 2110 W. Walnut Hill Ln., Suite 100, Irving, TX 75038, USA",
       "organizer": "Workforce Solutions Greater Dallas",
-      "details": "Meet recruiters including DART, Dallas College, TEKsystems, PNC Bank, Aramark, Tongrun International, Luxor Staffing, Product Connections, Berkshire Hathaway Automotive, Texas DPS, Dallas County Sheriff's Office, Goodwill Dallas, Coast Personnel, Blueprint Staffing, Ascend Dallas and others. Bring a résumé and register in WorkInTexas.com; job eligibility varies.",
-      "details_es": "Conoce reclutadores de DART, Dallas College, TEKsystems, PNC Bank, Aramark, Tongrun International, Luxor Staffing, Product Connections, Berkshire Hathaway Automotive, DPS de Texas, la oficina del sheriff del condado de Dallas, Goodwill Dallas, Coast Personnel, Blueprint Staffing, Ascend Dallas y otros. Lleva tu currículum e inscríbete en WorkInTexas.com; los requisitos varían según el puesto.",
+      "details": "Meet recruiters including DART, Dallas College, TEKsystems, PNC Bank, Aramark, Tongrun International, Luxor Staffing, Product Connections, Berkshire Hathaway Automotive, Texas DPS, Dallas County Sheriff's Office, Goodwill Dallas, Coast Personnel, Blueprint Staffing, Ascend Dallas and others. Bring a résumé and register in WorkInTexas.com; job eligibility varies. Organizer's individual page displays a conflicting past-event notice despite today's date and current job-fair calendar; confirm before traveling. Other listed employers include ProCollect, Eclipse Professional Services and Resource Employment Solutions.",
+      "details_es": "Conoce reclutadores de DART, Dallas College, TEKsystems, PNC Bank, Aramark, Tongrun International, Luxor Staffing, Product Connections, Berkshire Hathaway Automotive, DPS de Texas, la oficina del sheriff del condado de Dallas, Goodwill Dallas, Coast Personnel, Blueprint Staffing, Ascend Dallas y otros. Lleva tu currículum e inscríbete en WorkInTexas.com; los requisitos varían según el puesto. La ficha individual muestra un aviso contradictorio de evento pasado pese a la fecha de hoy y al calendario vigente; confirma antes de viajar. También figuran ProCollect, Eclipse Professional Services y Resource Employment Solutions.",
       "source_url": "https://www.wfsdallas.com/event/irving-job-fair-2/",
       "verified": true
     },
@@ -168,6 +98,34 @@
       "details": "Open to everyone; no eligibility restrictions, ID or existing client relationship required. Drive-through distribution.",
       "details_es": "Abierta a todas las personas; sin requisitos de elegibilidad, identificación ni necesidad de ser cliente. Distribución desde el automóvil.",
       "source_url": "https://www.dallasrapecrisis.org/news-and-agency-updates/n3sn5g3z7kkanlx-s64pj-5msaw-9pl7w-4cwke-4bbpl-9ncpz-mprbd-4kw9e-2nrgt-bm725-hjmrm-4r4l4-p8tmf-4rl4d-zryh5",
+      "verified": true
+    },
+    {
+      "date": "2026-12-16",
+      "time_local": "2:00 PM–3:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – Greenville",
+      "title_es": "Taller de currículum R.I.S.E. – Greenville",
+      "address": "Greenville Workforce Center, 6500 Greenville Ave., Suite 250, Dallas, TX 75206, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Learn to tailor résumés, highlight achievements and use relevant keywords. Register at WorkInTexas.com before attending; schedule may change.",
+      "details_es": "Aprende a adaptar tu currículum, destacar logros y usar palabras clave pertinentes. Inscríbete en WorkInTexas.com antes de asistir; el horario puede cambiar.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-42/2026-12-16/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-16",
+      "time_local": "2:00 PM–3:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. interview workshop – International District",
+      "title_es": "Taller de entrevistas R.I.S.E. – Distrito Internacional",
+      "address": "International District Workforce Center, 5757 Alpha Road, Suite 800, Dallas, TX 75240, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Practice interview preparation, responding to questions and following up with employers. Register at WorkInTexas.com before attending; schedule may change.",
+      "details_es": "Practica la preparación de entrevistas, las respuestas a preguntas y el seguimiento con empleadores. Inscríbete en WorkInTexas.com antes de asistir; el horario puede cambiar.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-59/2026-12-16/",
       "verified": true
     },
     {
@@ -438,6 +396,20 @@
     },
     {
       "date": "2026-12-19",
+      "time_local": "11:00 AM–1:00 PM",
+      "category": "Community",
+      "category_es": "Comunidad",
+      "title": "Corn husk doll making with Sal Barron",
+      "title_es": "Elaboración de muñecas de hojas de maíz con Sal Barron",
+      "address": "North Oak Cliff Branch Library, 302 W. Tenth St., Dallas, TX 75208, USA – Auditorium",
+      "organizer": "Dallas Public Library",
+      "details": "Family craft workshop exploring history and seasonal traditions through doll making. Registration and material fees not stated in the dated calendar.",
+      "details_es": "Taller familiar de manualidades para explorar la historia y las tradiciones de temporada creando muñecas. El calendario no indica inscripción ni costo de materiales.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-19&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-19",
       "time_local": "12:00 PM–3:00 PM",
       "category": "Community",
       "category_es": "Comunidad",
@@ -549,6 +521,34 @@
       "verified": true
     },
     {
+      "date": "2026-12-22",
+      "time_local": "3:30 PM–4:30 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "After-school arts and crafts – North Oak Cliff",
+      "title_es": "Arte y manualidades después de clases – North Oak Cliff",
+      "address": "North Oak Cliff Branch Library, 302 W. Tenth St., Dallas, TX 75208, USA – Auditorium",
+      "organizer": "Dallas Public Library",
+      "details": "Hands-on art or STEAM exploration for ages 6–12. Registration and fees not stated in the dated calendar.",
+      "details_es": "Exploración práctica de arte o STEAM para niños de 6 a 12 años. El calendario no indica inscripción ni costo.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-22&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-22",
+      "time_local": "4:00 PM–5:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Crafty Tuesdays – Polk-Wisdom",
+      "title_es": "Martes de manualidades – Polk-Wisdom",
+      "address": "Polk-Wisdom Branch Library, 7151 Library Lane, Dallas, TX 75232, USA – Classrooms A & B",
+      "organizer": "Dallas Public Library",
+      "details": "Hands-on creative projects for children ages 6–12. Registration and fees not stated in the dated calendar.",
+      "details_es": "Proyectos creativos prácticos para niños de 6 a 12 años. El calendario no indica inscripción ni costo.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-22&ongoing_events=hide",
+      "verified": true
+    },
+    {
       "date": "2026-12-28",
       "time_local": "11:30 AM–3:00 PM",
       "category": "Education",
@@ -602,6 +602,20 @@
       "details": "Students, employees, retirees and community members can explore training and IRS certification to help households access free tax preparation. Register through event page; virtual invitation arrives in one to two business days.",
       "details_es": "Estudiantes, empleados, jubilados y miembros de la comunidad pueden conocer la capacitación y certificación del IRS para ayudar a familias con la preparación gratuita de impuestos. Inscríbete en la ficha; la invitación virtual llega en uno o dos días hábiles.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/vita-volunteer-information-sessions-jan-2027/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-06",
+      "time_local": "2:00 PM–3:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "VITA tax assistance volunteer information session",
+      "title_es": "Sesión informativa para voluntarios de asistencia tributaria VITA",
+      "address": "Online (virtual Dallas College event)",
+      "organizer": "Dallas College",
+      "details": "Students, employees, retirees and community members can explore training and IRS certification to help households access free tax preparation. Register through event page; virtual invitation arrives in one to two business days.",
+      "details_es": "Estudiantes, empleados, jubilados y miembros de la comunidad pueden conocer la capacitación y certificación del IRS para ayudar a familias con la preparación gratuita de impuestos. Inscríbete en la ficha; la invitación virtual llega en uno o dos días hábiles.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/vita-volunteer-information-sessions-jan-2027/?event_type=recurs_1",
       "verified": true
     },
     {
@@ -843,6 +857,34 @@
       "verified": true
     },
     {
+      "date": "2027-02-12",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/",
+      "verified": true
+    },
+    {
+      "date": "2027-02-19",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/?event_type=recurs_1",
+      "verified": true
+    },
+    {
       "date": "2027-02-24",
       "time_local": "9:00 AM–1:00 PM",
       "category": "Food assistance",
@@ -910,6 +952,20 @@
       "details": "Free groceries for the public; no registration or student enrollment required. Free clothing may be available depending on inventory.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Puede haber ropa gratuita según las existencias.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/?event_type=recurs_2",
+      "verified": true
+    },
+    {
+      "date": "2027-02-26",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/?event_type=recurs_2",
       "verified": true
     }
   ]
