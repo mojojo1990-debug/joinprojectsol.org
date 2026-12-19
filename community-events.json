@@ -1,105 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-18T14:55:38Z",
+  "verified_at": "2026-12-19T14:25:17Z",
   "events": [
-    {
-      "date": "2026-12-18",
-      "time_local": "9:00 AM–4:00 PM",
-      "category": "Food assistance",
-      "category_es": "Ayuda alimentaria",
-      "title": "Community Pantry Day – Mountain View",
-      "title_es": "Día de despensa comunitaria – Mountain View",
-      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
-      "organizer": "Dallas College / North Texas Food Bank",
-      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; a separate college pantry directory lists another room, so confirm on arrival. Community clothing closet also offers up to five free items per month.",
-      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha del evento indica edificio S, salón S1016; otro directorio de despensas indica otro salón, así que confirma al llegar. El ropero comunitario también ofrece hasta cinco prendas gratuitas al mes.",
-      "source_url": "https://www.dallascollege.edu/events/basic-needs/2026/community-pantry-day-at-campuses-dec/?event_type=recurs_2",
-      "verified": true
-    },
-    {
-      "date": "2026-12-18",
-      "time_local": "9:00 AM–12:00 PM",
-      "category": "Food assistance",
-      "category_es": "Ayuda alimentaria",
-      "title": "UNT Dallas / NTFB free drive-through food distribution",
-      "title_es": "Distribución gratuita de alimentos UNT Dallas / NTFB",
-      "address": "UNT Dallas, 7350 University Hills Blvd., Dallas, TX 75241, USA (Parking Lot 2)",
-      "organizer": "UNT Dallas Office of Student Engagement / North Texas Food Bank",
-      "details": "Free drive-through groceries for the public until supplies run out. No recipient registration required. Volunteer sign-up is available through the event page; volunteers report at 8:30 AM, distribution starts at 9 AM.",
-      "details_es": "Alimentos gratuitos desde el automóvil para el público hasta agotar existencias. No se requiere inscripción para recibir alimentos. Inscripción para voluntarios en la ficha; llegada de voluntarios a las 8:30 a. m., distribución desde las 9 a. m.",
-      "source_url": "https://untdallas.campusgroups.com/admin/rsvp_boot?id=375698",
-      "verified": true
-    },
-    {
-      "date": "2026-12-18",
-      "time_local": "9:00 AM–4:00 PM",
-      "category": "Food assistance",
-      "category_es": "Ayuda alimentaria",
-      "title": "Community Pantry Day – Cedar Valley",
-      "title_es": "Día de despensa comunitaria – Cedar Valley",
-      "address": "Dallas College Cedar Valley, 3030 N. Dallas Ave., Lancaster, TX 75134, USA",
-      "organizer": "Dallas College",
-      "details": "Free groceries for the public; no student enrollment or advance registration listed. Up to five free clothing items per month. Event page lists Building B, Room B116; confirm location before visiting.",
-      "details_es": "Alimentos gratuitos para el público; no se indica inscripción previa ni se exige matrícula. Hasta cinco prendas gratuitas al mes. La página del evento indica edificio B, sala B116; confirma la ubicación antes de acudir.",
-      "source_url": "https://www.dallascollege.edu/events/basic-needs/2026/community-pantry-day-at-campuses-dec/?event_type=recurs_2",
-      "verified": true
-    },
-    {
-      "date": "2026-12-18",
-      "time_local": "9:00 AM–3:00 PM",
-      "category": "Food assistance",
-      "category_es": "Ayuda alimentaria",
-      "title": "Jubilee Park food pantry – appointment required",
-      "title_es": "Despensa de Jubilee Park – cita obligatoria",
-      "address": "Jubilee Park Food Pantry, 4603 Gurley Avenue, Dallas, TX 75223, USA",
-      "organizer": "Jubilee Park & Community Center",
-      "details": "Groceries and essentials for registered Jubilee Park residents only; advance registration and appointment required. See organizer for availability.",
-      "details_es": "Alimentos y artículos básicos solo para residentes registrados de Jubilee Park; se requiere registro previo y cita. Consulta disponibilidad con el organizador.",
-      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-appointment-required-31/2026-12-18/",
-      "verified": true
-    },
-    {
-      "date": "2026-12-18",
-      "time_local": "10:00 AM–12:00 PM",
-      "category": "Volunteering",
-      "category_es": "Voluntariado",
-      "title": "Street outreach driving volunteer",
-      "title_es": "Voluntariado de conducción para repartir alimentos",
-      "address": "6919 Lindsley Ave., Dallas, TX 75223, USA",
-      "organizer": "Soup Angels",
-      "details": "One volunteer driver needed to help distribute prepared soup and water in East Dallas. RSVP via event; confirm vehicle requirements and availability; volunteer waiver applies.",
-      "details_es": "Se necesita una persona voluntaria para conducir y repartir sopa y agua en East Dallas. Inscríbete en el evento; confirma requisitos del vehículo y disponibilidad; se requiere aceptar la exención de responsabilidad.",
-      "source_url": "https://www.soupangels.org/event-details/soup-pantry-street-outreach-driving-volunteer-2026-12-18-10-00",
-      "verified": true
-    },
-    {
-      "date": "2026-12-18",
-      "time_local": "11:30 AM–12:30 PM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "R.I.S.E. résumé workshop – Opportunity Center",
-      "title_es": "Taller R.I.S.E. de currículum – Opportunity Center",
-      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "For job seekers: develop targeted résumés that highlight skills and achievements. Register beforehand at WorkInTexas.com; dates and times may change.",
-      "details_es": "Para quienes buscan empleo: prepara currículums adaptados que destaquen habilidades y logros. Inscríbete previamente en WorkInTexas.com; fechas y horarios sujetos a cambios.",
-      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-6/2026-12-18/",
-      "verified": true
-    },
-    {
-      "date": "2026-12-18",
-      "time_local": "3:00 PM–4:00 PM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "R.I.S.E. interview workshop – Opportunity Center",
-      "title_es": "Taller R.I.S.E. de entrevistas – Opportunity Center",
-      "address": "Opportunity Workforce Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
-      "organizer": "Workforce Solutions Greater Dallas",
-      "details": "For job seekers: practice interview preparation, answering questions and follow-up. Register beforehand at WorkInTexas.com; dates and times may change.",
-      "details_es": "Para quienes buscan empleo: practica la preparación para entrevistas, respuestas y seguimiento. Inscríbete previamente en WorkInTexas.com; fechas y horarios sujetos a cambios.",
-      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-55/2026-12-18/",
-      "verified": true
-    },
     {
       "date": "2026-12-19",
       "time_local": "8:30 AM–2:00 PM",
@@ -409,6 +311,34 @@
       "verified": true
     },
     {
+      "date": "2026-12-23",
+      "time_local": "5:30 PM–7:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "SPARK! in the Park: Winter Wonderland",
+      "title_es": "¡SPARK! en el parque: Maravillas de invierno",
+      "address": "Halperin Park, 12th Street Center, 626 S. R. L. Thornton Fwy., Dallas, TX 75203, USA",
+      "organizer": "Halperin Park / SPARK! Dallas",
+      "details": "Free hands-on winter arts, crafts and sensory learning for children and families. Open to the public; no registration required.",
+      "details_es": "Actividades gratuitas de arte, manualidades y aprendizaje sensorial de invierno para niños y familias. Abierto al público; no se requiere inscripción.",
+      "source_url": "https://www.halperinpark.org/events/spark-in-the-park-winter-wonderland-2026-12-23",
+      "verified": true
+    },
+    {
+      "date": "2026-12-28",
+      "time_local": "11:00 AM–12:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Launch Your Career orientation – Irving",
+      "title_es": "Orientación Launch Your Career – Irving",
+      "address": "Irving Workforce Center, 2110 W. Walnut Hill Ln., Suite 100, Irving, TX 75038, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Job seekers can explore career planning, job search support, skills development and WIOA training resources. Register at https://www.workintexas.com/ before attending. Schedule subject to change.",
+      "details_es": "Las personas que buscan empleo pueden explorar planificación profesional, apoyo para buscar trabajo, desarrollo de habilidades y recursos de capacitación WIOA. Inscríbete en https://www.workintexas.com/ antes de asistir. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orienteation-information-session-7/2026-12-28/",
+      "verified": true
+    },
+    {
       "date": "2026-12-28",
       "time_local": "11:30 AM–3:00 PM",
       "category": "Education",
@@ -490,6 +420,20 @@
       "details": "Free digital skills classes and individual technology help for adults; beginners welcome. English and Spanish classes offered. Eligible adults 18+ may earn one laptop after eight qualifying classes within four months, one class per week counts, while supplies last. Confirm class time and enrollment with organizer.",
       "details_es": "Clases gratuitas de habilidades digitales y ayuda tecnológica individual para adultos; principiantes bienvenidos. Hay clases en inglés y español. Los mayores de 18 años que cumplan los requisitos pueden obtener una computadora portátil tras ocho clases válidas en cuatro meses, una por semana, hasta agotar existencias. Confirma horario e inscripción.",
       "source_url": "https://www.connecteddallas.org/event/tech-mondays-martin-luther-king-library",
+      "verified": true
+    },
+    {
+      "date": "2027-01-04",
+      "time_local": "11:00 AM–12:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Launch Your Career orientation – Irving",
+      "title_es": "Orientación Launch Your Career – Irving",
+      "address": "Irving Workforce Center, 2110 W. Walnut Hill Ln., Suite 100, Irving, TX 75038, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Job seekers can explore career planning, job search support, skills development and WIOA training resources. Register at https://www.workintexas.com/ before attending. Schedule subject to change.",
+      "details_es": "Las personas que buscan empleo pueden explorar planificación profesional, apoyo para buscar trabajo, desarrollo de habilidades y recursos de capacitación WIOA. Inscríbete en https://www.workintexas.com/ antes de asistir. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orienteation-information-session-7/2027-01-04/",
       "verified": true
     },
     {
@@ -717,6 +661,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-22",
+      "time_local": "9:00 AM–2:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Pleasant Grove",
+      "title_es": "Día de despensa comunitaria – Pleasant Grove",
+      "address": "Dallas College Pleasant Grove Center, 802 S. Buckner Blvd., Dallas, TX 75217, USA, first floor, Room 102",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or college enrollment required. This location closes at 2 PM, earlier than the other centers. Clothing may be available depending on inventory.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Esta sede cierra a las 2 p. m., antes que los otros centros. Puede haber ropa según las existencias.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/",
+      "verified": true
+    },
+    {
       "date": "2027-01-27",
       "time_local": "9:00 AM–1:00 PM",
       "category": "Food assistance",
@@ -728,6 +686,20 @@
       "details": "Free groceries for anyone in need; no sign-up required. Volunteer registration link also available on organizer page.",
       "details_es": "Alimentos gratuitos para cualquier persona que los necesite; no se requiere inscripción. La página del organizador también ofrece un enlace para voluntariado.",
       "source_url": "https://www.ftsoutreach.org/events/2026/11/7/mobile-pantry-nnnp3-tbfxd",
+      "verified": true
+    },
+    {
+      "date": "2027-01-27",
+      "time_local": "10:00 AM–12:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Drive-through pantry – Cedar Valley",
+      "title_es": "Despensa desde el automóvil – Cedar Valley",
+      "address": "Dallas College Cedar Valley Campus, 3030 N. Dallas Ave., Lancaster, TX 75134, USA, parking lot S1",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public while supplies last; first come, first served. No registration required. Vehicle required; self-report household size without documentation. Severe weather may cause cancellation or rescheduling.",
+      "details_es": "Alimentos gratuitos para el público hasta agotar existencias, por orden de llegada. No se requiere inscripción. Se necesita vehículo y declarar el tamaño del hogar sin comprobantes. El mal tiempo puede causar cancelación o reprogramación.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/drive-thru-pantry-day-2027-01-27-cedar-valley/",
       "verified": true
     },
     {
@@ -857,6 +829,20 @@
       "verified": true
     },
     {
+      "date": "2027-02-12",
+      "time_local": "9:00 AM–2:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Pleasant Grove",
+      "title_es": "Día de despensa comunitaria – Pleasant Grove",
+      "address": "Dallas College Pleasant Grove Center, 802 S. Buckner Blvd., Dallas, TX 75217, USA, first floor, Room 102",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or college enrollment required. This location closes at 2 PM, earlier than the other centers. Clothing may be available depending on inventory.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Esta sede cierra a las 2 p. m., antes que los otros centros. Puede haber ropa según las existencias.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/?event_type=recurs_1",
+      "verified": true
+    },
+    {
       "date": "2027-02-19",
       "time_local": "9:00 AM–4:00 PM",
       "category": "Food assistance",
@@ -952,6 +938,34 @@
       "details": "Free groceries for the public; no registration or student enrollment required. Free clothing may be available depending on inventory.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Puede haber ropa gratuita según las existencias.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/?event_type=recurs_2",
+      "verified": true
+    },
+    {
+      "date": "2027-02-26",
+      "time_local": "9:00 AM–2:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Pleasant Grove",
+      "title_es": "Día de despensa comunitaria – Pleasant Grove",
+      "address": "Dallas College Pleasant Grove Center, 802 S. Buckner Blvd., Dallas, TX 75217, USA, first floor, Room 102",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or college enrollment required. This location closes at 2 PM, earlier than the other centers. Clothing may be available depending on inventory.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Esta sede cierra a las 2 p. m., antes que los otros centros. Puede haber ropa según las existencias.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/?event_type=recurs_2",
+      "verified": true
+    },
+    {
+      "date": "2027-03-31",
+      "time_local": "10:00 AM–12:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Drive-through pantry – Pleasant Grove",
+      "title_es": "Despensa desde el automóvil – Pleasant Grove",
+      "address": "Dallas College Pleasant Grove Center, 802 S. Buckner Blvd., Dallas, TX 75217, USA, parking lot",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public while supplies last; first come, first served. No registration required. Vehicle required; self-report household size without documentation. Severe weather may cause cancellation or rescheduling.",
+      "details_es": "Alimentos gratuitos para el público hasta agotar existencias, por orden de llegada. No se requiere inscripción. Se necesita vehículo y declarar el tamaño del hogar sin comprobantes. El mal tiempo puede causar cancelación o reprogramación.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/drive-thru-pantry-day-2027-03-31-pgc/",
       "verified": true
     }
   ]
