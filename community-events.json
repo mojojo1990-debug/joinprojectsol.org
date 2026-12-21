@@ -1,21 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-20T14:19:24Z",
+  "verified_at": "2026-12-21T14:17:07Z",
   "events": [
-    {
-      "date": "2026-12-20",
-      "time_local": "6:00 PM–7:00 PM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "Sensory Wonders Sundays – holiday edition",
-      "title_es": "Domingos sensoriales – edición navideña",
-      "address": "Halperin Park, 12th Street Center, 626 S. R. L. Thornton Fwy., Dallas, TX 75203, USA",
-      "organizer": "Halperin Park / Oh Gosh Kids",
-      "details": "Sensory play, stories, music and crafts for children ages 1–4 with caregivers. Park activities are generally free; the event offers an RSVP option. Confirm reservation requirements and availability.",
-      "details_es": "Juego sensorial, cuentos, música y manualidades para niños de 1 a 4 años con cuidadores. Las actividades del parque suelen ser gratuitas; el evento ofrece una opción de confirmación de asistencia. Confirma los requisitos y la disponibilidad.",
-      "source_url": "https://www.halperinpark.org/events/sensory-wonders-sundays-with-oh-gosh-kids-2026-12-20",
-      "verified": true
-    },
     {
       "date": "2026-12-21",
       "time_local": "11:00 AM–12:00 PM",
@@ -140,6 +126,34 @@
       "details": "Hands-on creative projects for children ages 6–12. Registration and fees not stated in the dated calendar.",
       "details_es": "Proyectos creativos prácticos para niños de 6 a 12 años. El calendario no indica inscripción ni costo.",
       "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-22&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-22",
+      "time_local": "2:00 PM–3:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – International District",
+      "title_es": "Taller de currículum R.I.S.E. – Distrito Internacional",
+      "address": "International District Workforce Center, 5757 Alpha Road, Suite 800, Dallas, TX 75240, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "No-cost workshop for job seekers on tailoring résumés, highlighting achievements and using relevant keywords. Register before attending at WorkInTexas.com; schedule subject to change.",
+      "details_es": "Taller gratuito para personas que buscan empleo sobre adaptación del currículum, logros y palabras clave. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-41/2026-12-22/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-22",
+      "time_local": "2:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Launch Your Career orientation – Pleasant Grove",
+      "title_es": "Orientación para iniciar tu carrera – Pleasant Grove",
+      "address": "Pleasant Grove Workforce Center, 1125 S. Buckner Blvd., Dallas, TX 75217, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "No-cost orientation for job seekers on career planning, job search and WIOA training resources. Register before attending at WorkInTexas.com; schedule subject to change.",
+      "details_es": "Orientación gratuita para personas que buscan empleo sobre planificación profesional, búsqueda laboral y capacitación WIOA. Inscríbete previamente en WorkInTexas.com; horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orientation-information-session-5/2026-12-22/",
       "verified": true
     },
     {
@@ -465,6 +479,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-12",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry stocking volunteer shift",
+      "title_es": "Turno de voluntariado para abastecer la despensa de Jubilee Park",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help stock pantry shelves. New volunteers complete an application and waiver; returning volunteers reserve a shift. Confirm age eligibility and remaining capacity.",
+      "details_es": "Ayuda a abastecer la despensa. Los nuevos voluntarios completan una solicitud y una exención de responsabilidad; quienes regresan reservan turno. Confirma requisitos de edad y disponibilidad.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-stocking-volunteer-opportunity/2027-01-12/",
+      "verified": true
+    },
+    {
       "date": "2027-01-13",
       "time_local": "12:00 PM–2:00 PM",
       "category": "Food assistance",
@@ -493,6 +521,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-13",
+      "time_local": "11:00 AM–3:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "MLK Celebration Job Fair",
+      "title_es": "Feria de empleo de la celebración de MLK",
+      "address": "Briscoe Carpenter Livestock Center, Fair Park, 1403 Washington Street, Dallas, TX 75210, USA",
+      "organizer": "City of Dallas / Workforce Solutions Greater Dallas",
+      "details": "Free public job fair; the city advertises 75 employers, with interviews and possible job offers. Industries include manufacturing, logistics, healthcare and transportation. Register through the organizer's ticket page: https://www.eventbrite.com/e/2027-mlk-celebration-job-fair-tickets-2003933381689. Employer participation and hiring requirements may vary.",
+      "details_es": "Feria de empleo gratuita y abierta al público; la ciudad anuncia 75 empleadores, con entrevistas y posibles ofertas. Sectores: manufactura, logística, salud y transporte. Inscríbete en https://www.eventbrite.com/e/2027-mlk-celebration-job-fair-tickets-2003933381689. La participación y los requisitos laborales pueden variar.",
+      "source_url": "https://dallasmlkcenter.com/2027-mlk-celebration-week/",
+      "verified": true
+    },
+    {
       "date": "2027-01-15",
       "time_local": "9:00 AM–4:00 PM",
       "category": "Food assistance",
@@ -518,6 +560,20 @@
       "details": "Help restore the preserve. RSVP; arrive by 8:45 AM to register. Children over 12 welcome with an adult. Bring water and closed-toe shoes; tools provided. If canceled, rescheduled to the following Saturday. The current event page says Jan 16; an older filtered calendar shows Jan 9, so reconfirm before travel.",
       "details_es": "Ayuda a restaurar la reserva. Confirma asistencia y llega a las 8:45 a. m. para registrarte. Menores mayores de 12 años con un adulto. Lleva agua y calzado cerrado; se proporcionan herramientas. Si se cancela, se reprograma para el sábado siguiente. La ficha actual indica el 16 de enero; un calendario filtrado anterior muestra el 9, así que confirma antes de salir.",
       "source_url": "https://www.texaslandconservancy.org/events/oak-cliff-nature-preserve-workday-january-2027",
+      "verified": true
+    },
+    {
+      "date": "2027-01-16",
+      "time_local": "9:00 AM–2:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "MLK Fest – Community Day of Service",
+      "title_es": "Festival MLK – Día de servicio comunitario",
+      "address": "MLK Community Center, 2922 Martin Luther King Jr. Blvd., Dallas, TX 75215, USA",
+      "organizer": "ReActivate Dallas / The Walls Project / City of Dallas",
+      "details": "Free community service day with neighborhood cleanup, mural projects and a resource fair. Register for a volunteer service zone through the organizer; age requirements not specified. Organizer registration details: https://www.eventbrite.com/e/mlk-fest-festival-of-service-south-dallas-2027-tickets-2004628164804.",
+      "details_es": "Día gratuito de servicio comunitario con limpieza del vecindario, murales y feria de recursos. Inscríbete para recibir una zona de servicio; no se especifican edades. Información de inscripción: https://www.eventbrite.com/e/mlk-fest-festival-of-service-south-dallas-2027-tickets-2004628164804.",
+      "source_url": "https://dallasmlkcenter.com/2027-mlk-celebration-week/",
       "verified": true
     },
     {
@@ -910,6 +966,20 @@
       "details": "Free groceries for the public; no registration or student enrollment required. Free clothing may be available depending on inventory.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Puede haber ropa gratuita según las existencias.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/?event_type=recurs_3",
+      "verified": true
+    },
+    {
+      "date": "2027-03-12",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/?event_type=recurs_4",
       "verified": true
     },
     {
