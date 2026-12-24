@@ -1,49 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-23T14:05:34Z",
+  "verified_at": "2026-12-24T14:38:43Z",
   "events": [
-    {
-      "date": "2026-12-23",
-      "time_local": "10:00 AM–11:00 AM",
-      "category": "Employment",
-      "category_es": "Empleo",
-      "title": "Career Launch Pad – MLK Library",
-      "title_es": "Impulso profesional – Biblioteca MLK",
-      "address": "2922 Martin Luther King Jr. Blvd., Dallas, TX 75215, USA (Computer Area)",
-      "organizer": "Dallas Public Library",
-      "details": "Individual job-search and career guidance for adults 18+. Registration required; confirm appointment availability.",
-      "details_es": "Orientación individual de empleo y carrera para mayores de 18 años. Inscripción obligatoria; confirma disponibilidad de cita.",
-      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-23&ongoing_events=hide",
-      "verified": true
-    },
-    {
-      "date": "2026-12-23",
-      "time_local": "4:00 PM–5:00 PM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "Innovation Station – Polk-Wisdom",
-      "title_es": "Estación de innovación – Polk-Wisdom",
-      "address": "7151 Library Lane, Dallas, TX 75232, USA (Classrooms A & B)",
-      "organizer": "Dallas Public Library",
-      "details": "Hands-on STEM activities for children ages 6–12. No registration or fee listed in dated calendar.",
-      "details_es": "Actividades prácticas de ciencia, tecnología, ingeniería y matemáticas para niños de 6 a 12 años. El calendario no indica inscripción ni costo.",
-      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-23&ongoing_events=hide",
-      "verified": true
-    },
-    {
-      "date": "2026-12-23",
-      "time_local": "5:30 PM–7:00 PM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "SPARK! in the Park: Winter Wonderland",
-      "title_es": "¡SPARK! en el parque: Maravillas de invierno",
-      "address": "Halperin Park, 12th Street Center, 626 S. R. L. Thornton Fwy., Dallas, TX 75203, USA",
-      "organizer": "Halperin Park / SPARK! Dallas",
-      "details": "Free hands-on winter arts, crafts and sensory learning for children and families. Open to the public; no registration required.",
-      "details_es": "Actividades gratuitas de arte, manualidades y aprendizaje sensorial de invierno para niños y familias. Abierto al público; no se requiere inscripción.",
-      "source_url": "https://www.halperinpark.org/events/spark-in-the-park-winter-wonderland-2026-12-23",
-      "verified": true
-    },
     {
       "date": "2026-12-25",
       "time_local": "11:00 AM–12:00 PM",
@@ -56,6 +14,48 @@
       "details": "Free warm meal; everyone is welcome. Organizer requests registration for diners and volunteers who can cook, serve or clean up. Registration is open; use the signup on the event page.",
       "details_es": "Comida caliente gratuita; todas las personas son bienvenidas. El organizador solicita inscripción para comensales y voluntarios que puedan cocinar, servir o limpiar. Inscripción abierta mediante el enlace del evento.",
       "source_url": "https://www.clifftemple.org/events/2026/12/25/christmas-day-lunch",
+      "verified": true
+    },
+    {
+      "date": "2026-12-26",
+      "time_local": "10:30 AM–11:30 AM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Explore Your Senses! – Dallas West",
+      "title_es": "¡Explora tus sentidos! – Dallas West",
+      "address": "Dallas West Branch Library, 2332 Singleton Blvd., Dallas, TX 75212, USA (Auditorium)",
+      "organizer": "Dallas Public Library",
+      "details": "Free sensory play and early literacy activities for ages 0–5. Caregivers must participate. No advance registration listed.",
+      "details_es": "Actividades gratuitas de juego sensorial y lectura temprana para niños de 0 a 5 años. Los cuidadores deben participar. No se indica inscripción previa.",
+      "source_url": "https://dallaslibrary.librarymarket.com/event/explore-your-senses-510040",
+      "verified": true
+    },
+    {
+      "date": "2026-12-26",
+      "time_local": "11:00 AM–1:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Comfy Crochet – North Oak Cliff",
+      "title_es": "Croché en compañía – North Oak Cliff",
+      "address": "North Oak Cliff Branch Library, 302 W. Tenth St., Dallas, TX 75208, USA (Conference Room)",
+      "organizer": "Dallas Public Library",
+      "details": "Free fiber arts gathering for adults 18 and older; all experience levels welcome. No registration listed in the dated calendar.",
+      "details_es": "Reunión gratuita de artes textiles para mayores de 18 años; todos los niveles de experiencia son bienvenidos. El calendario no indica inscripción.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-26&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-26",
+      "time_local": "11:00 AM–1:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Paper Expressions: vision boards for the new year",
+      "title_es": "Expresiones en papel: tableros de metas para el año nuevo",
+      "address": "Paul Laurence Dunbar Lancaster-Kiest Branch Library, 2008 E. Kiest Blvd., Dallas, TX 75216, USA (Classrooms A & B)",
+      "organizer": "Dallas Public Library / I Love South Dallas",
+      "details": "Free all-ages paper crafting and goal-setting workshop; materials provided. Organizer ticket page: https://www.eventbrite.com/e/vision-boards-for-new-year-goals-tickets-2005669184522. Confirm ticket availability; library calendar does not mark registration required.",
+      "details_es": "Taller gratuito de manualidades en papel y planificación de metas para todas las edades; se proporcionan materiales. Boletos del organizador: https://www.eventbrite.com/e/vision-boards-for-new-year-goals-tickets-2005669184522. Confirma disponibilidad; el calendario de la biblioteca no indica inscripción obligatoria.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-26&ongoing_events=hide",
       "verified": true
     },
     {
@@ -297,6 +297,34 @@
       "verified": true
     },
     {
+      "date": "2027-01-04",
+      "time_local": "3:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – Pleasant Grove",
+      "title_es": "Taller R.I.S.E. de currículum – Pleasant Grove",
+      "address": "Pleasant Grove Workforce Center, 1125 S. Buckner Blvd., Dallas, TX 75217, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "No-cost workshop for job seekers on adapting résumés to vacancies, presenting skills and achievements, and using relevant keywords. Register first at https://www.workintexas.com/. Schedule subject to change.",
+      "details_es": "Taller gratuito para personas que buscan empleo sobre cómo adaptar el currículum a las vacantes, presentar habilidades y logros, y utilizar palabras clave pertinentes. Inscríbete antes en https://www.workintexas.com/. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-46/2027-01-04/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-04",
+      "time_local": "11:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park senior meals volunteer shift",
+      "title_es": "Turno de voluntariado de comidas para mayores – Jubilee Park",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help set up, serve meals to seniors and clean up. New volunteers must complete the application and waiver; returning volunteers must reserve a shift using the organizer's event page. Age requirements not specified; confirm availability.",
+      "details_es": "Ayuda a preparar el espacio, servir comidas a personas mayores y limpiar. Los nuevos voluntarios deben completar la solicitud y la exención de responsabilidad; quienes regresan deben reservar un turno mediante la página del evento. No se especifica la edad mínima; confirma disponibilidad.",
+      "source_url": "https://www.jubileecenter.org/calendar/senior-meals-volunteer-opportunity/2027-01-04/",
+      "verified": true
+    },
+    {
       "date": "2027-01-05",
       "time_local": "9:00 AM–12:00 PM",
       "category": "Volunteering",
@@ -325,6 +353,34 @@
       "verified": true
     },
     {
+      "date": "2027-01-05",
+      "time_local": "11:00 AM–12:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé essentials – Irving",
+      "title_es": "R.I.S.E. fundamentos del currículum – Irving",
+      "address": "Irving Workforce Center, 2110 W. Walnut Hill Ln., Suite 100, Irving, TX 75038, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "No-cost workshop for job seekers on adapting résumés to vacancies, presenting skills and achievements, and using relevant keywords. Register first at https://www.workintexas.com/. Schedule subject to change.",
+      "details_es": "Taller gratuito para personas que buscan empleo sobre cómo adaptar el currículum a las vacantes, presentar habilidades y logros, y utilizar palabras clave pertinentes. Inscríbete antes en https://www.workintexas.com/. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-5/2027-01-05/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-05",
+      "time_local": "2:00 PM–3:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé workshop – International District",
+      "title_es": "Taller R.I.S.E. de currículum – Distrito Internacional",
+      "address": "International District Workforce Center, 5757 Alpha Rd., Suite 800, Dallas, TX 75240, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "No-cost workshop for job seekers on adapting résumés to vacancies, presenting skills and achievements, and using relevant keywords. Register first at https://www.workintexas.com/. Schedule subject to change.",
+      "details_es": "Taller gratuito para personas que buscan empleo sobre cómo adaptar el currículum a las vacantes, presentar habilidades y logros, y utilizar palabras clave pertinentes. Inscríbete antes en https://www.workintexas.com/. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-47/2027-01-05/",
+      "verified": true
+    },
+    {
       "date": "2027-01-06",
       "time_local": "12:30 PM–3:00 PM",
       "category": "Volunteering",
@@ -350,6 +406,20 @@
       "details": "Students, employees, retirees and community members can explore training and IRS certification to help households access free tax preparation. Register through event page; virtual invitation arrives in one to two business days.",
       "details_es": "Estudiantes, empleados, jubilados y miembros de la comunidad pueden conocer la capacitación y certificación del IRS para ayudar a familias con la preparación gratuita de impuestos. Inscríbete en la ficha; la invitación virtual llega en uno o dos días hábiles.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/vita-volunteer-information-sessions-jan-2027/?event_type=recurs_1",
+      "verified": true
+    },
+    {
+      "date": "2027-01-06",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – morning",
+      "title_es": "Turno matutino de voluntariado en despensa – Jubilee Park",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Assist families in selecting groceries. New volunteers must complete the application and waiver; returning volunteers must reserve a shift using the organizer's event page. Age requirements not specified; confirm availability.",
+      "details_es": "Ayuda a las familias a seleccionar alimentos. Los nuevos voluntarios deben completar la solicitud y la exención de responsabilidad; quienes regresan deben reservar un turno mediante la página del evento. No se especifica la edad mínima; confirma disponibilidad.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity/2027-01-06/",
       "verified": true
     },
     {
@@ -840,6 +910,20 @@
       "details": "Free groceries for the public; no registration or student enrollment required. Free clothing may be available depending on inventory.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Puede haber ropa gratuita según las existencias.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/?event_type=recurs_1",
+      "verified": true
+    },
+    {
+      "date": "2027-02-12",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley Campus, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (Building B, Room B116)",
+      "organizer": "Dallas College",
+      "details": "Free groceries for the general public; college enrollment not required. No advance registration listed. Community members may also receive up to five free clothing items per month.",
+      "details_es": "Alimentos gratuitos para el público general; no es necesario ser estudiante. No se indica inscripción previa. También se pueden recibir hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/",
       "verified": true
     },
     {
