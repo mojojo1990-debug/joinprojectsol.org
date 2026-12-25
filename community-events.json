@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-24T14:38:43Z",
+  "verified_at": "2026-12-25T14:48:19Z",
   "events": [
     {
       "date": "2026-12-25",
@@ -11,8 +11,8 @@
       "title_es": "Almuerzo comunitario de Navidad",
       "address": "Cliff Temple Baptist Church, 125 Sunset Ave., Dallas, TX 75208, USA",
       "organizer": "Cliff Temple Baptist Church",
-      "details": "Free warm meal; everyone is welcome. Organizer requests registration for diners and volunteers who can cook, serve or clean up. Registration is open; use the signup on the event page.",
-      "details_es": "Comida caliente gratuita; todas las personas son bienvenidas. El organizador solicita inscripción para comensales y voluntarios que puedan cocinar, servir o limpiar. Inscripción abierta mediante el enlace del evento.",
+      "details": "Free warm meal; everyone is welcome. Organizer requests registration for diners and volunteers who can cook, serve or clean up. Registration is open; use the signup on the event page. Registration: https://clifftemple.churchcenter.com/registrations/events/4078997",
+      "details_es": "Comida caliente gratuita; todas las personas son bienvenidas. El organizador solicita inscripción para comensales y voluntarios que puedan cocinar, servir o limpiar. Inscripción abierta mediante el enlace del evento. Inscripción: https://clifftemple.churchcenter.com/registrations/events/4078997",
       "source_url": "https://www.clifftemple.org/events/2026/12/25/christmas-day-lunch",
       "verified": true
     },
@@ -325,6 +325,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-04",
+      "time_local": "2:00 PM–3:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé essentials – Grand Prairie",
+      "title_es": "Fundamentos de currículum R.I.S.E. – Grand Prairie",
+      "address": "Grand Prairie Workforce Center, 801 State Highway 161, Suite 500, Grand Prairie, TX 75051, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Free workshop for job seekers on targeted résumés, accomplishments, skills and relevant keywords. Register at https://www.workintexas.com/ before attending. Schedule subject to change.",
+      "details_es": "Taller gratuito para personas que buscan empleo sobre currículums adaptados, logros, habilidades y palabras clave. Inscríbete antes en https://www.workintexas.com/. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-33/",
+      "verified": true
+    },
+    {
       "date": "2027-01-05",
       "time_local": "9:00 AM–12:00 PM",
       "category": "Volunteering",
@@ -423,6 +437,34 @@
       "verified": true
     },
     {
+      "date": "2027-01-06",
+      "time_local": "2:00 PM–3:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. résumé essentials – Greenville",
+      "title_es": "Fundamentos de currículum R.I.S.E. – Greenville",
+      "address": "Greenville Workforce Center, 6500 Greenville Ave., Suite 250, Dallas, TX 75206, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Free workshop for job seekers on targeted résumés, accomplishments, skills and relevant keywords. Register at https://www.workintexas.com/ before attending. Schedule subject to change.",
+      "details_es": "Taller gratuito para personas que buscan empleo sobre currículums adaptados, logros, habilidades y palabras clave. Inscríbete antes en https://www.workintexas.com/. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-45/2027-01-06/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-07",
+      "time_local": "11:30 AM–12:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. WorkInTexas workshop – Garland",
+      "title_es": "Taller R.I.S.E. de WorkInTexas – Garland",
+      "address": "Garland Workforce Center, 530 Clara Barton Blvd., Suite 270, Garland, TX 75042, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Free workshop for job seekers and employers on profiles, job searches and postings. Register at https://www.workintexas.com/ before attending. Schedule subject to change.",
+      "details_es": "Taller gratuito para personas que buscan empleo y empleadores sobre perfiles, búsquedas y vacantes. Inscríbete antes en https://www.workintexas.com/. Horario sujeto a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-work-in-texas-workshop-14/2027-01-07/",
+      "verified": true
+    },
+    {
       "date": "2027-01-08",
       "time_local": "9:00 AM–4:00 PM",
       "category": "Food assistance",
@@ -507,6 +549,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-11",
+      "time_local": "10:00 AM–11:00 AM",
+      "category": "Community",
+      "category_es": "Comunidad",
+      "title": "City of Dallas community budget meeting – Singing Hills",
+      "title_es": "Reunión comunitaria sobre el presupuesto de Dallas – Singing Hills",
+      "address": "New Singing Hills Recreation Center, 6805 Patrol Way, Dallas, TX 75241, USA",
+      "organizer": "City of Dallas Budget & Management Services",
+      "details": "Free public meeting for residents to share priorities for federal housing and community development funds, including neighborhood improvements and youth and senior services. No registration required. Local time follows the organizer's event listing.",
+      "details_es": "Reunión pública gratuita para que residentes compartan prioridades sobre fondos federales de vivienda y desarrollo comunitario, incluidas mejoras del vecindario y servicios para jóvenes y personas mayores. No se requiere inscripción. Hora local según el anuncio del organizador.",
+      "source_url": "https://www.eventbrite.com/e/city-wide-community-engagement-meeting-2-singing-hills-recreation-center-tickets-2005821133004",
+      "verified": true
+    },
+    {
       "date": "2027-01-12",
       "time_local": "9:00 AM–12:00 PM",
       "category": "Volunteering",
@@ -563,6 +619,48 @@
       "verified": true
     },
     {
+      "date": "2027-01-13",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – morning",
+      "title_es": "Turno de voluntariado en despensa Jubilee Park – mañana",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select nutritious food. First-time volunteers must complete an application and waiver; returning volunteers reserve a shift using the organizer's links. Confirm age eligibility, availability and meeting point.",
+      "details_es": "Ayuda a las familias a elegir alimentos nutritivos. Los nuevos voluntarios deben completar una solicitud y una exención de responsabilidad; quienes regresan deben reservar un turno mediante los enlaces del organizador. Confirma requisitos de edad, disponibilidad y punto de encuentro.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity/2027-01-13/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-13",
+      "time_local": "12:30 PM–3:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – afternoon",
+      "title_es": "Turno de voluntariado en despensa Jubilee Park – tarde",
+      "address": "Jubilee Park Food Pantry, 4603 Gurley Avenue, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select nutritious food. First-time volunteers must complete an application and waiver; returning volunteers reserve a shift using the organizer's links. Confirm age eligibility, availability and meeting point.",
+      "details_es": "Ayuda a las familias a elegir alimentos nutritivos. Los nuevos voluntarios deben completar una solicitud y una exención de responsabilidad; quienes regresan deben reservar un turno mediante los enlaces del organizador. Confirma requisitos de edad, disponibilidad y punto de encuentro.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity-2/2027-01-13/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-14",
+      "time_local": "6:00 PM–7:00 PM",
+      "category": "Community",
+      "category_es": "Comunidad",
+      "title": "City of Dallas community budget meeting – Janie C. Turner",
+      "title_es": "Reunión comunitaria sobre el presupuesto de Dallas – Janie C. Turner",
+      "address": "Janie C. Turner Recreation Center, 6424 Elam Rd., Dallas, TX, USA",
+      "organizer": "City of Dallas Budget & Management Services",
+      "details": "Free public meeting for residents to share priorities for federal housing and community development funds, including neighborhood improvements and youth and senior services. No registration required. Local time follows the organizer's event listing.",
+      "details_es": "Reunión pública gratuita para que residentes compartan prioridades sobre fondos federales de vivienda y desarrollo comunitario, incluidas mejoras del vecindario y servicios para jóvenes y personas mayores. No se requiere inscripción. Hora local según el anuncio del organizador.",
+      "source_url": "https://www.eventbrite.com/e/city-wide-community-engagement-meeting-5-janie-c-turner-rec-center-tickets-2005821973518",
+      "verified": true
+    },
+    {
       "date": "2027-01-15",
       "time_local": "9:00 AM–4:00 PM",
       "category": "Food assistance",
@@ -573,6 +671,20 @@
       "organizer": "Dallas College / North Texas Food Bank",
       "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_1",
+      "verified": true
+    },
+    {
+      "date": "2027-01-15",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley Campus, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (Building B, Room B116)",
+      "organizer": "Dallas College",
+      "details": "Free groceries for the general public, not just students. Up to five clothing items per month may also be available. No advance registration listed.",
+      "details_es": "Alimentos gratuitos para el público general, no solo estudiantes. También puede haber hasta cinco prendas de ropa al mes. No se indica inscripción previa.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_1",
       "verified": true
     },
@@ -798,6 +910,34 @@
       "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_3",
+      "verified": true
+    },
+    {
+      "date": "2027-01-29",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley Campus, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (Building B, Room B116)",
+      "organizer": "Dallas College",
+      "details": "Free groceries for the general public, not just students. Up to five clothing items per month may also be available. No advance registration listed.",
+      "details_es": "Alimentos gratuitos para el público general, no solo estudiantes. También puede haber hasta cinco prendas de ropa al mes. No se indica inscripción previa.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_3",
+      "verified": true
+    },
+    {
+      "date": "2027-01-30",
+      "time_local": "9:00 AM–3:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Dallas ISD STEM Expo",
+      "title_es": "Expo STEM de Dallas ISD",
+      "address": "Fair Park Automobile Building, 3809 Grand Ave., Dallas, TX 75210, USA",
+      "organizer": "Dallas Independent School District",
+      "details": "Free for all Dallas-area families, with hands-on science, robotics, coding and engineering activities. Printed or mobile ticket required; register through the organizer's page. Free parking in Lot 2 via Gate 2, 925 S. Haskell Ave. The detailed event and ticket pages give 3 PM as the end time; the general district calendar lists 1 PM. Confirm before arriving late.",
+      "details_es": "Gratis para todas las familias del área de Dallas, con actividades prácticas de ciencia, robótica, programación e ingeniería. Se requiere boleto impreso o móvil; inscríbete en la página del organizador. Estacionamiento gratuito en lote 2 por puerta 2, 925 S. Haskell Ave. Las páginas específicas del evento y boletos indican cierre a las 3 p. m.; el calendario general del distrito indica 1 p. m. Confirma antes de llegar tarde.",
+      "source_url": "https://www.dallasisd.org/departments/academic-services/stem-expo",
       "verified": true
     },
     {
@@ -1119,6 +1259,20 @@
       "organizer": "Dallas College / North Texas Food Bank",
       "details": "Free groceries for the public; no registration or student status required. Event page lists S Building, Room S1016; college pantry directory lists V Building, Room V1108. Confirm room before visiting. Clothing closet offers up to five free items per month.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. La ficha indica edificio S, salón S1016; el directorio indica edificio V, salón V1108. Confirma el salón antes de acudir. El ropero ofrece hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/?event_type=recurs_4",
+      "verified": true
+    },
+    {
+      "date": "2027-03-12",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley Campus, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (Building B, Room B116)",
+      "organizer": "Dallas College",
+      "details": "Free groceries for the general public, not just students. Up to five clothing items per month may also be available. No advance registration listed.",
+      "details_es": "Alimentos gratuitos para el público general, no solo estudiantes. También puede haber hasta cinco prendas de ropa al mes. No se indica inscripción previa.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/?event_type=recurs_4",
       "verified": true
     },
