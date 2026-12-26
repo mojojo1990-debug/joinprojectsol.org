@@ -1,21 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-25T14:48:19Z",
+  "verified_at": "2026-12-26T14:23:26Z",
   "events": [
-    {
-      "date": "2026-12-25",
-      "time_local": "11:00 AM–12:00 PM",
-      "category": "Food assistance",
-      "category_es": "Ayuda alimentaria",
-      "title": "Christmas Day community lunch",
-      "title_es": "Almuerzo comunitario de Navidad",
-      "address": "Cliff Temple Baptist Church, 125 Sunset Ave., Dallas, TX 75208, USA",
-      "organizer": "Cliff Temple Baptist Church",
-      "details": "Free warm meal; everyone is welcome. Organizer requests registration for diners and volunteers who can cook, serve or clean up. Registration is open; use the signup on the event page. Registration: https://clifftemple.churchcenter.com/registrations/events/4078997",
-      "details_es": "Comida caliente gratuita; todas las personas son bienvenidas. El organizador solicita inscripción para comensales y voluntarios que puedan cocinar, servir o limpiar. Inscripción abierta mediante el enlace del evento. Inscripción: https://clifftemple.churchcenter.com/registrations/events/4078997",
-      "source_url": "https://www.clifftemple.org/events/2026/12/25/christmas-day-lunch",
-      "verified": true
-    },
     {
       "date": "2026-12-26",
       "time_local": "10:30 AM–11:30 AM",
@@ -56,6 +42,20 @@
       "details": "Free all-ages paper crafting and goal-setting workshop; materials provided. Organizer ticket page: https://www.eventbrite.com/e/vision-boards-for-new-year-goals-tickets-2005669184522. Confirm ticket availability; library calendar does not mark registration required.",
       "details_es": "Taller gratuito de manualidades en papel y planificación de metas para todas las edades; se proporcionan materiales. Boletos del organizador: https://www.eventbrite.com/e/vision-boards-for-new-year-goals-tickets-2005669184522. Confirma disponibilidad; el calendario de la biblioteca no indica inscripción obligatoria.",
       "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-26&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2026-12-27",
+      "time_local": "8:30 AM–10:30 AM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Sunday prairie restoration workday – Twelve Hills",
+      "title_es": "Jornada dominical de restauración de pradera – Twelve Hills",
+      "address": "Twelve Hills Nature Center, 817 Mary Cliff Road, Dallas, TX 75208, USA",
+      "organizer": "Twelve Hills Nature Center",
+      "details": "Help restore native prairie by planting, weeding and watering. All skill levels welcome; children must be supervised by parents. Bring water, gloves and closed-toe shoes. Tools available. No advance registration listed for individuals; large groups should contact the organizer. Canceled in rain or freezing weather. Dated event ends at 10:30 AM; general volunteer FAQ lists 11 AM.",
+      "details_es": "Ayuda a restaurar la pradera nativa mediante siembra, deshierbe y riego. Se aceptan todos los niveles; los menores deben estar supervisados por sus padres. Lleva agua, guantes y calzado cerrado. Hay herramientas disponibles. No se indica inscripción previa individual; los grupos grandes deben contactar al organizador. Se cancela si llueve o hay temperaturas bajo cero. El evento indica que termina a las 10:30 AM; las preguntas frecuentes generales indican las 11 AM.",
+      "source_url": "https://twelvehills.org/events/sunday-prairie-restoration-workdays/",
       "verified": true
     },
     {
@@ -759,6 +759,34 @@
       "verified": true
     },
     {
+      "date": "2027-01-20",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – morning",
+      "title_es": "Turno matutino de voluntariado en despensa – Jubilee Park",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select groceries. First-time volunteers complete the application and waiver; returning volunteers reserve a shift through the event page. Minimum age and remaining capacity not specified; confirm with organizer.",
+      "details_es": "Ayuda a las familias a elegir alimentos. Los nuevos voluntarios completan la solicitud y una exención de responsabilidad; quienes regresan reservan un turno mediante la página del evento. No se indican edad mínima ni cupos disponibles; confirma con el organizador.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity/2027-01-20/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-20",
+      "time_local": "12:30 PM–3:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – afternoon",
+      "title_es": "Turno vespertino de voluntariado en despensa – Jubilee Park",
+      "address": "Jubilee Park Food Pantry, 4603 Gurley Avenue, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select groceries. First-time volunteers complete the application and waiver; returning volunteers reserve a shift through the event page. Minimum age and remaining capacity not specified; confirm with organizer.",
+      "details_es": "Ayuda a las familias a elegir alimentos. Los nuevos voluntarios completan la solicitud y una exención de responsabilidad; quienes regresan reservan un turno mediante la página del evento. No se indican edad mínima ni cupos disponibles; confirma con el organizador.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity-2/2027-01-20/",
+      "verified": true
+    },
+    {
       "date": "2027-01-21",
       "time_local": "2:00 PM–3:00 PM",
       "category": "Volunteering",
@@ -882,6 +910,48 @@
       "details": "Free groceries for the public while supplies last; first come, first served. No registration required. Vehicle required; self-report household size without documentation. Severe weather may cause cancellation or rescheduling.",
       "details_es": "Alimentos gratuitos para el público hasta agotar existencias, por orden de llegada. No se requiere inscripción. Se necesita vehículo y declarar el tamaño del hogar sin comprobantes. El mal tiempo puede causar cancelación o reprogramación.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/drive-thru-pantry-day-2027-01-27-cedar-valley/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-27",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – morning",
+      "title_es": "Turno matutino de voluntariado en despensa – Jubilee Park",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select groceries. First-time volunteers complete the application and waiver; returning volunteers reserve a shift through the event page. Minimum age and remaining capacity not specified; confirm with organizer.",
+      "details_es": "Ayuda a las familias a elegir alimentos. Los nuevos voluntarios completan la solicitud y una exención de responsabilidad; quienes regresan reservan un turno mediante la página del evento. No se indican edad mínima ni cupos disponibles; confirma con el organizador.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity/2027-01-27/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-27",
+      "time_local": "12:30 PM–3:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – afternoon",
+      "title_es": "Turno vespertino de voluntariado en despensa – Jubilee Park",
+      "address": "Jubilee Park Food Pantry, 4603 Gurley Avenue, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select groceries. First-time volunteers complete the application and waiver; returning volunteers reserve a shift through the event page. Minimum age and remaining capacity not specified; confirm with organizer.",
+      "details_es": "Ayuda a las familias a elegir alimentos. Los nuevos voluntarios completan la solicitud y una exención de responsabilidad; quienes regresan reservan un turno mediante la página del evento. No se indican edad mínima ni cupos disponibles; confirma con el organizador.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity-2/2027-01-27/",
+      "verified": true
+    },
+    {
+      "date": "2027-01-27",
+      "time_local": "10:00 AM–12:30 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Dallas Job Fair – Catalyst Career Group",
+      "title_es": "Feria de empleo de Dallas – Catalyst Career Group",
+      "address": "Renaissance Dallas Addison Hotel, 15201 Dallas Parkway, Addison, TX 75001, USA",
+      "organizer": "Catalyst Career Group",
+      "details": "Free for all job seekers. Meet hiring employers; check for the list of companies and openings 48 hours before the fair. Advance registration recommended for updates: https://www.eventbrite.com/e/dallas-job-fair-tickets-2005646022243 . Bring résumé copies. Free parking with validation at registration.",
+      "details_es": "Gratis para todas las personas que buscan empleo. Conoce a empleadores que contratan; consulta la lista de empresas y vacantes 48 horas antes de la feria. Se recomienda inscripción previa para recibir avisos: https://www.eventbrite.com/e/dallas-job-fair-tickets-2005646022243 . Lleva copias del currículum. Estacionamiento gratuito con validación al registrarse.",
+      "source_url": "https://catalystcareergroup.com/event/dallas-job-fair-jan2027/",
       "verified": true
     },
     {
@@ -1081,6 +1151,20 @@
       "verified": true
     },
     {
+      "date": "2027-02-19",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (Building B, Room B116)",
+      "organizer": "Dallas College",
+      "details": "Free groceries for the public; college enrollment not required. Up to five free clothing items per month may also be available. No advance registration listed.",
+      "details_es": "Alimentos gratuitos para el público; no es necesario ser estudiante. También puede haber hasta cinco prendas gratuitas al mes. No se indica inscripción previa.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/?event_type=recurs_1",
+      "verified": true
+    },
+    {
       "date": "2027-02-24",
       "time_local": "9:00 AM–1:00 PM",
       "category": "Food assistance",
@@ -1176,6 +1260,20 @@
       "details": "Free groceries for the public; no registration or student enrollment required. Free clothing may be available depending on inventory.",
       "details_es": "Alimentos gratuitos para el público; no se requiere inscripción ni ser estudiante. Puede haber ropa gratuita según las existencias.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-jan-mar-2027/?event_type=recurs_2",
+      "verified": true
+    },
+    {
+      "date": "2027-02-26",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (Building B, Room B116)",
+      "organizer": "Dallas College",
+      "details": "Free groceries for the public; college enrollment not required. Up to five free clothing items per month may also be available. No advance registration listed.",
+      "details_es": "Alimentos gratuitos para el público; no es necesario ser estudiante. También puede haber hasta cinco prendas gratuitas al mes. No se indica inscripción previa.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-feb-march/?event_type=recurs_2",
       "verified": true
     },
     {
