@@ -1,49 +1,7 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-26T14:23:26Z",
+  "verified_at": "2026-12-27T14:50:22Z",
   "events": [
-    {
-      "date": "2026-12-26",
-      "time_local": "10:30 AM–11:30 AM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "Explore Your Senses! – Dallas West",
-      "title_es": "¡Explora tus sentidos! – Dallas West",
-      "address": "Dallas West Branch Library, 2332 Singleton Blvd., Dallas, TX 75212, USA (Auditorium)",
-      "organizer": "Dallas Public Library",
-      "details": "Free sensory play and early literacy activities for ages 0–5. Caregivers must participate. No advance registration listed.",
-      "details_es": "Actividades gratuitas de juego sensorial y lectura temprana para niños de 0 a 5 años. Los cuidadores deben participar. No se indica inscripción previa.",
-      "source_url": "https://dallaslibrary.librarymarket.com/event/explore-your-senses-510040",
-      "verified": true
-    },
-    {
-      "date": "2026-12-26",
-      "time_local": "11:00 AM–1:00 PM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "Comfy Crochet – North Oak Cliff",
-      "title_es": "Croché en compañía – North Oak Cliff",
-      "address": "North Oak Cliff Branch Library, 302 W. Tenth St., Dallas, TX 75208, USA (Conference Room)",
-      "organizer": "Dallas Public Library",
-      "details": "Free fiber arts gathering for adults 18 and older; all experience levels welcome. No registration listed in the dated calendar.",
-      "details_es": "Reunión gratuita de artes textiles para mayores de 18 años; todos los niveles de experiencia son bienvenidos. El calendario no indica inscripción.",
-      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-26&ongoing_events=hide",
-      "verified": true
-    },
-    {
-      "date": "2026-12-26",
-      "time_local": "11:00 AM–1:00 PM",
-      "category": "Education",
-      "category_es": "Educación",
-      "title": "Paper Expressions: vision boards for the new year",
-      "title_es": "Expresiones en papel: tableros de metas para el año nuevo",
-      "address": "Paul Laurence Dunbar Lancaster-Kiest Branch Library, 2008 E. Kiest Blvd., Dallas, TX 75216, USA (Classrooms A & B)",
-      "organizer": "Dallas Public Library / I Love South Dallas",
-      "details": "Free all-ages paper crafting and goal-setting workshop; materials provided. Organizer ticket page: https://www.eventbrite.com/e/vision-boards-for-new-year-goals-tickets-2005669184522. Confirm ticket availability; library calendar does not mark registration required.",
-      "details_es": "Taller gratuito de manualidades en papel y planificación de metas para todas las edades; se proporcionan materiales. Boletos del organizador: https://www.eventbrite.com/e/vision-boards-for-new-year-goals-tickets-2005669184522. Confirma disponibilidad; el calendario de la biblioteca no indica inscripción obligatoria.",
-      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-26&ongoing_events=hide",
-      "verified": true
-    },
     {
       "date": "2026-12-27",
       "time_local": "8:30 AM–10:30 AM",
@@ -129,6 +87,20 @@
       "verified": true
     },
     {
+      "date": "2026-12-28",
+      "time_local": "2:00 PM–3:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "Launch Your Career orientation – Grand Prairie",
+      "title_es": "Orientación Inicia tu carrera – Grand Prairie",
+      "address": "Grand Prairie Workforce Center, 801 State Highway 161, Suite 500, Grand Prairie, TX 75051, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Free career orientation for job seekers: skills development, job search, WIOA training and support services. Register at https://www.workintexas.com/ before attending. Dates and times subject to change.",
+      "details_es": "Orientación laboral gratuita para personas que buscan empleo: desarrollo de habilidades, búsqueda de trabajo, capacitación WIOA y servicios de apoyo. Inscríbete en https://www.workintexas.com/ antes de asistir. Fechas y horarios sujetos a cambios.",
+      "source_url": "https://www.wfsdallas.com/event/launch-your-career-orientation-information-session-3-2/2026-12-28/",
+      "verified": true
+    },
+    {
       "date": "2026-12-29",
       "time_local": "10:30 AM–11:30 AM",
       "category": "Education",
@@ -168,6 +140,20 @@
       "details": "No-cost workshop for job seekers on tailoring résumés, highlighting accomplishments and using relevant keywords. Register at WorkInTexas.com before attending; schedule subject to change.",
       "details_es": "Taller gratuito para personas que buscan empleo sobre adaptación de currículums, logros y palabras clave pertinentes. Inscríbete antes en WorkInTexas.com; horario sujeto a cambios.",
       "source_url": "https://www.wfsdallas.com/event/r-i-s-e-say-it-in-writing-resume-workshop-33/2026-12-29/",
+      "verified": true
+    },
+    {
+      "date": "2026-12-29",
+      "time_local": "2:00 PM–3:00 PM",
+      "category": "Community",
+      "category_es": "Comunidad",
+      "title": "Mario Kart Tournament – Hampton-Illinois",
+      "title_es": "Torneo de Mario Kart – Hampton-Illinois",
+      "address": "Hampton-Illinois Branch Library, 2951 S Hampton Road, Dallas, TX 75224, USA (Black Box Theater)",
+      "organizer": "Dallas Public Library",
+      "details": "Free friendly video game competition for children ages 6–12; beginners welcome. No advance registration listed.",
+      "details_es": "Competencia amistosa gratuita de videojuegos para niños de 6 a 12 años; se aceptan principiantes. No se indica inscripción previa.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2026-12-29&ongoing_events=hide",
       "verified": true
     },
     {
@@ -252,6 +238,20 @@
       "details": "Free painting activity for adults 18+. Registration required; registered attendees receive a painting kit on arrival.",
       "details_es": "Actividad gratuita de pintura para mayores de 18 años. Inscripción obligatoria; las personas inscritas reciben un kit de pintura al llegar.",
       "source_url": "https://dallaslibrary.librarymarket.com/events/feed/html?_wrapper_format=lc_calendar_feed&current_date=2027-01-02&ongoing_events=hide",
+      "verified": true
+    },
+    {
+      "date": "2027-01-02",
+      "time_local": "11:00 AM–12:30 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Understanding DNA-based traits – Dallas Genealogical Society",
+      "title_es": "Comprender los rasgos basados en el ADN – Sociedad Genealógica de Dallas",
+      "address": "J. Erik Jonsson Central Library, 1515 Young Street, Dallas, TX 75201, USA (O’Hara Hall, 7th floor)",
+      "organizer": "Dallas Public Library / Dallas Genealogical Society",
+      "details": "Free educational talk for adults 18+ about interpreting genetic trait reports and their limitations. Hospitality at 10:30 AM; meeting at 11 AM followed by the lecture. Online attendance available via the society website. No advance registration listed.",
+      "details_es": "Charla educativa gratuita para mayores de 18 años sobre la interpretación de informes de rasgos genéticos y sus limitaciones. Recepción a las 10:30 a. m.; reunión a las 11 a. m., seguida de la charla. Se puede asistir en línea mediante el sitio de la sociedad. No se indica inscripción previa.",
+      "source_url": "https://dallaslibrary.librarymarket.com/event/dallas-genealogical-society-general-meeting-509476",
       "verified": true
     },
     {
@@ -1011,6 +1011,48 @@
       "verified": true
     },
     {
+      "date": "2027-02-02",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry stocking volunteer shift",
+      "title_es": "Turno de voluntariado para abastecer la despensa de Jubilee Park",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help stock pantry shelves. New volunteers complete an application and waiver; returning volunteers reserve a shift. Confirm age eligibility and capacity.",
+      "details_es": "Ayuda a abastecer la despensa. Los nuevos voluntarios completan una solicitud y una exención de responsabilidad; quienes regresan reservan turno. Confirma requisitos de edad y disponibilidad.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-stocking-volunteer-opportunity/2027-02-02/",
+      "verified": true
+    },
+    {
+      "date": "2027-02-03",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – morning",
+      "title_es": "Turno de voluntariado para ayudar a seleccionar alimentos – mañana",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select groceries. New volunteers complete an application and waiver; returning volunteers reserve a shift. Confirm age eligibility and capacity.",
+      "details_es": "Ayuda a las familias a seleccionar alimentos. Los nuevos voluntarios completan una solicitud y una exención de responsabilidad; quienes regresan reservan turno. Confirma requisitos de edad y disponibilidad.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity/2027-02-03/",
+      "verified": true
+    },
+    {
+      "date": "2027-02-03",
+      "time_local": "12:30 PM–3:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry shopping volunteer shift – afternoon",
+      "title_es": "Turno de voluntariado para ayudar a seleccionar alimentos – tarde",
+      "address": "Jubilee Park Food Pantry, 4603 Gurley Avenue, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help families select groceries. New volunteers complete an application and waiver; returning volunteers reserve a shift. Confirm age eligibility and capacity.",
+      "details_es": "Ayuda a las familias a seleccionar alimentos. Los nuevos voluntarios completan una solicitud y una exención de responsabilidad; quienes regresan reservan turno. Confirma requisitos de edad y disponibilidad.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-shopping-volunteer-opportunity-2/2027-02-03/",
+      "verified": true
+    },
+    {
       "date": "2027-02-06",
       "time_local": "9:00 AM–1:00 PM",
       "category": "Food assistance",
@@ -1036,6 +1078,20 @@
       "details": "Help restore the preserve. RSVP; arrive by 8:45 AM to register. Children over 12 welcome with an adult. Bring water and closed-toe shoes; tools provided. If canceled, rescheduled to the following Saturday.",
       "details_es": "Ayuda a restaurar la reserva. Confirma asistencia y llega a las 8:45 a. m. para registrarte. Menores mayores de 12 años con un adulto. Lleva agua y calzado cerrado; se proporcionan herramientas. Si se cancela, se reprograma para el sábado siguiente.",
       "source_url": "https://www.texaslandconservancy.org/events/oak-cliff-nature-preserve-workday-february-2027",
+      "verified": true
+    },
+    {
+      "date": "2027-02-09",
+      "time_local": "9:00 AM–12:00 PM",
+      "category": "Volunteering",
+      "category_es": "Voluntariado",
+      "title": "Jubilee Park pantry stocking volunteer shift",
+      "title_es": "Turno de voluntariado para abastecer la despensa de Jubilee Park",
+      "address": "Jubilee Park & Community Center, 917 Bank Street, Dallas, TX 75223, USA",
+      "organizer": "Jubilee Park & Community Center",
+      "details": "Help stock pantry shelves. New volunteers complete an application and waiver; returning volunteers reserve a shift. Confirm age eligibility and capacity.",
+      "details_es": "Ayuda a abastecer la despensa. Los nuevos voluntarios completan una solicitud y una exención de responsabilidad; quienes regresan reservan turno. Confirma requisitos de edad y disponibilidad.",
+      "source_url": "https://www.jubileecenter.org/calendar/food-pantry-stocking-volunteer-opportunity/2027-02-09/",
       "verified": true
     },
     {
