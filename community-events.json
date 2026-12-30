@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-30T14:56:21Z",
+  "verified_at": "2026-12-30T15:03:59Z",
   "events": [
+    {
+      "date": "2026-12-30",
+      "time_local": "11:00 AM–12:00 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Toddler Storytime – Highland Hills",
+      "title_es": "Hora de cuentos para pequeños – Highland Hills",
+      "address": "Highland Hills Branch Library, 6200 Bonnie View Road, Dallas, TX 75241, USA (Children's Area)",
+      "organizer": "Dallas Public Library",
+      "details": "Free stories, songs and simple early-literacy activities for children ages 0–5. Advance registration not listed; check the official calendar for changes.",
+      "details_es": "Cuentos, canciones y actividades sencillas de lectura temprana gratuitas para niños de 0 a 5 años. No se indica inscripción previa; consulta el calendario oficial para cambios.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/upcoming",
+      "verified": true
+    },
+    {
+      "date": "2026-12-30",
+      "time_local": "1:30 PM–3:30 PM",
+      "category": "Education",
+      "category_es": "Educación",
+      "title": "Vision Board Craft – Pleasant Grove",
+      "title_es": "Manualidad de tablero de metas – Pleasant Grove",
+      "address": "Pleasant Grove Branch Library, 7310 Lake June Road, Dallas, TX 75217, USA (Classrooms A & B)",
+      "organizer": "Dallas Public Library",
+      "details": "Free family craft activity using magazines, images and creative supplies to set goals. Advance registration not listed; check the official calendar for changes.",
+      "details_es": "Actividad familiar gratuita de manualidades con revistas, imágenes y materiales creativos para establecer metas. No se indica inscripción previa; consulta el calendario oficial para cambios.",
+      "source_url": "https://dallaslibrary.librarymarket.com/events/upcoming",
+      "verified": true
+    },
     {
       "date": "2026-12-31",
       "time_local": "11:00 AM–12:00 PM",
@@ -395,6 +423,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-08",
+      "time_local": "3:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. interviewing workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de entrevistas – Opportunity Center",
+      "address": "The Opportunity Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Workshop for job seekers on preparing for interviews, answering questions and presenting strengths in person or online. Register at https://www.workintexas.com/ before attending; schedules may change.",
+      "details_es": "Taller para personas que buscan empleo sobre preparación para entrevistas, cómo responder preguntas y presentar fortalezas en persona o en línea. Inscríbete antes en https://www.workintexas.com/; los horarios pueden cambiar.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-55/2027-01-08/",
+      "verified": true
+    },
+    {
       "date": "2027-01-09",
       "time_local": "8:30 AM–approximately 10:30 AM",
       "category": "Volunteering",
@@ -633,6 +675,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-15",
+      "time_local": "3:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. interviewing workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de entrevistas – Opportunity Center",
+      "address": "The Opportunity Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Workshop for job seekers on preparing for interviews, answering questions and presenting strengths in person or online. Register at https://www.workintexas.com/ before attending; schedules may change.",
+      "details_es": "Taller para personas que buscan empleo sobre preparación para entrevistas, cómo responder preguntas y presentar fortalezas en persona o en línea. Inscríbete antes en https://www.workintexas.com/; los horarios pueden cambiar.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-55/2027-01-15/",
+      "verified": true
+    },
+    {
       "date": "2027-01-16",
       "time_local": "9:00 AM–12:00 PM",
       "category": "Volunteering",
@@ -815,6 +871,20 @@
       "verified": true
     },
     {
+      "date": "2027-01-22",
+      "time_local": "3:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. interviewing workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de entrevistas – Opportunity Center",
+      "address": "The Opportunity Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Workshop for job seekers on preparing for interviews, answering questions and presenting strengths in person or online. Register at https://www.workintexas.com/ before attending; schedules may change.",
+      "details_es": "Taller para personas que buscan empleo sobre preparación para entrevistas, cómo responder preguntas y presentar fortalezas en persona o en línea. Inscríbete antes en https://www.workintexas.com/; los horarios pueden cambiar.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-55/2027-01-22/",
+      "verified": true
+    },
+    {
       "date": "2027-01-26",
       "time_local": "9:00 AM–12:00 PM",
       "category": "Volunteering",
@@ -952,6 +1022,20 @@
       "details": "Free groceries for the general public, not just students. Up to five clothing items per month may also be available. No advance registration listed.",
       "details_es": "Alimentos gratuitos para el público general, no solo estudiantes. También puede haber hasta cinco prendas de ropa al mes. No se indica inscripción previa.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-jan/?event_type=recurs_3",
+      "verified": true
+    },
+    {
+      "date": "2027-01-29",
+      "time_local": "3:00 PM–4:00 PM",
+      "category": "Employment",
+      "category_es": "Empleo",
+      "title": "R.I.S.E. interviewing workshop – Opportunity Center",
+      "title_es": "Taller R.I.S.E. de entrevistas – Opportunity Center",
+      "address": "The Opportunity Center, 1610 S. Malcolm X Blvd., Dallas, TX 75226, USA",
+      "organizer": "Workforce Solutions Greater Dallas",
+      "details": "Workshop for job seekers on preparing for interviews, answering questions and presenting strengths in person or online. Register at https://www.workintexas.com/ before attending; schedules may change.",
+      "details_es": "Taller para personas que buscan empleo sobre preparación para entrevistas, cómo responder preguntas y presentar fortalezas en persona o en línea. Inscríbete antes en https://www.workintexas.com/; los horarios pueden cambiar.",
+      "source_url": "https://www.wfsdallas.com/event/r-i-s-e-get-ready-get-hired-interviewing-workshop-55/2027-01-29/",
       "verified": true
     },
     {
@@ -1599,6 +1683,76 @@
       "verified": true
     },
     {
+      "date": "2027-04-09",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA (S Building, Room S1016)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no enrollment or registration required. Up to five free clothing items per month may be available.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. Puede haber hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-april-may/?event_type=recurs_1",
+      "verified": true
+    },
+    {
+      "date": "2027-04-09",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley Campus, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (B Building, Room B116)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no enrollment or registration required. Up to five free clothing items per month may be available.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. Puede haber hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-april-may/?event_type=recurs_1",
+      "verified": true
+    },
+    {
+      "date": "2027-04-16",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – RedBird",
+      "title_es": "Día de despensa comunitaria – RedBird",
+      "address": "Dallas College Workforce Center at RedBird, 3662 W. Camp Wisdom Rd., Suite 2065, Dallas, TX 75237, USA (second floor, RB251)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no enrollment or registration required. Free clothing availability and quantity vary by inventory.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. La disponibilidad y cantidad de ropa gratuita dependen de las existencias.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-april-2027/?event_type=recurs_1",
+      "verified": true
+    },
+    {
+      "date": "2027-04-16",
+      "time_local": "9:00 AM–2:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Pleasant Grove",
+      "title_es": "Día de despensa comunitaria – Pleasant Grove",
+      "address": "Dallas College Pleasant Grove Center, 802 S. Buckner Blvd., Dallas, TX 75217, USA (first floor, Room 102)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no enrollment or registration required. Free clothing availability and quantity vary by inventory.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. La disponibilidad y cantidad de ropa gratuita dependen de las existencias.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-april-2027/?event_type=recurs_1",
+      "verified": true
+    },
+    {
+      "date": "2027-04-16",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – West Dallas",
+      "title_es": "Día de despensa comunitaria – West Dallas",
+      "address": "Dallas College West Dallas Center, 3330 N. Hampton Road, Dallas, TX 75212, USA (Room W163)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no enrollment or registration required. Free clothing availability and quantity vary by inventory.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. La disponibilidad y cantidad de ropa gratuita dependen de las existencias.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-centers-april-2027/?event_type=recurs_1",
+      "verified": true
+    },
+    {
       "date": "2027-04-28",
       "time_local": "10:00 AM–12:00 PM",
       "category": "Food assistance",
@@ -1624,6 +1778,34 @@
       "details": "Free groceries for the public while supplies last; first come, first served. Vehicle required; self-declare household size, no proof or registration required. Severe weather may cause cancellation or rescheduling; check Dallas College updates.",
       "details_es": "Alimentos gratuitos para el público hasta agotar existencias, por orden de llegada. Se requiere vehículo y declarar el tamaño del hogar sin comprobante ni inscripción. El clima severo puede causar cancelación o cambio de fecha; consulta avisos de Dallas College.",
       "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/drive-thru-pantry-day-2027-05-26-west-dallas-center/",
+      "verified": true
+    },
+    {
+      "date": "2027-05-28",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Mountain View",
+      "title_es": "Día de despensa comunitaria – Mountain View",
+      "address": "Dallas College Mountain View Campus, 4849 W. Illinois Ave., Dallas, TX 75211, USA (S Building, Room S1016)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no enrollment or registration required. Up to five free clothing items per month may be available.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. Puede haber hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-april-may/?event_type=recurs_8",
+      "verified": true
+    },
+    {
+      "date": "2027-05-28",
+      "time_local": "9:00 AM–4:00 PM",
+      "category": "Food assistance",
+      "category_es": "Ayuda alimentaria",
+      "title": "Community Pantry Day – Cedar Valley",
+      "title_es": "Día de despensa comunitaria – Cedar Valley",
+      "address": "Dallas College Cedar Valley Campus, 3030 N. Dallas Ave., Lancaster, TX 75134, USA (B Building, Room B116)",
+      "organizer": "Dallas College / North Texas Food Bank",
+      "details": "Free groceries for the public; no enrollment or registration required. Up to five free clothing items per month may be available.",
+      "details_es": "Alimentos gratuitos para el público; no se requiere ser estudiante ni inscribirse. Puede haber hasta cinco prendas gratuitas al mes.",
+      "source_url": "https://www.dallascollege.edu/events/basic-needs/2027/community-pantry-day-at-campuses-april-may/?event_type=recurs_8",
       "verified": true
     },
     {
